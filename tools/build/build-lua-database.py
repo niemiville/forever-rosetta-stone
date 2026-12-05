@@ -387,7 +387,7 @@ def export_database(documents, output, dev_debug=False, globalstring_keys=None):
 
 
 def get_manifest(dev_debug=False):
-    template = Path(__file__).with_name('addon-manifest.toc').read_bytes()
+    template = Path(__file__).with_name('addon-manifest.toc').read_bytes().replace(b'\r\n', b'\n')
 
     if dev_debug:
         template = template.replace(

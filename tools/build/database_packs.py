@@ -26,7 +26,7 @@ def write_pack(root, name, version, pages, interface):
         f'## X-Rosetta-Catalog: {version}\n'
         '\ndata.lua\n'
     )
-    (directory / (name + '.toc')).write_text(manifest, encoding='utf-8')
+    (directory / (name + '.toc')).write_text(manifest, encoding='utf-8', newline='\n')
     entries = ''.join(
         f'    [{json.dumps(key)}] = {json.dumps(value.decode("ascii"))},\n'
         for key, value in sorted(pages.items())
@@ -36,4 +36,4 @@ def write_pack(root, name, version, pages, interface):
         f'ForeverRosettaStoneDB:RegisterStorage({json.dumps(name)}, {json.dumps(version)}, {{\n'
         + entries + '})\n'
     )
-    (directory / 'data.lua').write_text(source, encoding='ascii')
+    (directory / 'data.lua').write_text(source, encoding='ascii', newline='\n')

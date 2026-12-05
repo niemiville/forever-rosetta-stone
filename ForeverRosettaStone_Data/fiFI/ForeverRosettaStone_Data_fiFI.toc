@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Forever Rosetta Stone: Data_fiFI
+## LoadOnDemand: 1
+## Dependencies: ForeverRosettaStone
+## X-Rosetta-Catalog: 8d2092f0195a6169b1aade5f3ed3bdcdca4a24cbb1747ca937fca6f959e5be4c
+
+data.lua

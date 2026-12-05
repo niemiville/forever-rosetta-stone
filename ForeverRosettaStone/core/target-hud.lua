@@ -58,7 +58,15 @@ local function UpdateTracker(tracker, block)
     local target = ForeverRosettaStoneDB:GetQuest(block.id, "fiFI")
     local source = ForeverRosettaStoneDB:GetQuest(block.id, GetLocale())
     if target and source and target.title then
-        ReplaceIfFits(block.HeaderText, source.title, Addon:FormatQuestText(target.title, block.id, "fiFI"))
+        local title = Addon:FormatQuestText(target.title, block.id, "fiFI")
+        local visible = block.HeaderText and Key(block.HeaderText:GetText())
+        local prefix, rest
+        if visible then prefix, rest = visible:match("^(%[%d+%]%s+)(.+)$") end
+        if title and rest and rest == Key(source.title) then
+            ReplaceIfFits(block.HeaderText, visible, prefix .. title)
+        else
+            ReplaceIfFits(block.HeaderText, source.title, title)
+        end
     end
 
     local translations = {}
