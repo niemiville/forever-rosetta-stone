@@ -322,6 +322,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie 4 tasangon hiipijän kynttä Melor Stonehoofille Ukkosjyrkänteelle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous êtes avide d'explorations, ça se voit. J’avais aussi le désir d'explorer, autrefois…\n\nD'explorer, et de chasser. Car chasser est le plus grand honneur d'un tauren.\n\nSi vous désirez suivre cette voie, Melor Stonehoof peut vous y aider. Il est à Thunder Bluff, sur la Cime des chasseurs.\n\nPour lui prouver vos compétences et votre résolution, apportez-lui les griffes de Rôdeurs des basses plaines de Mulgore. Ils sont robustes et astucieux, une proie parfaite pour de jeunes {class}s qui suivent la voie du chasseur.",
       "dialogue": {

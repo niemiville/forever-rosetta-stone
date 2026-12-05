@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Orjantappuraterän rotko",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Ravin de Roncelame",
       "translationMetadata": {

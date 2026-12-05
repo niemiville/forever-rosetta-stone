@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Sorkkaan koteloitu terä",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Lame écrin-de-sabot",
       "translationMetadata": {

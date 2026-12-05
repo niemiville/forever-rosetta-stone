@@ -324,6 +324,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "2b3df2008d6ce3d49881": "Kun tuot heimolle lihaa ja sulkia, otat ensimmäisen askeleen kohti sitä, että päällikkö tunnustaa sinut metsästäjäksi.",
+        "9b9e8e23731b6990bd93": "Sinussa on ainesta. Vielä näytät heimolle, mihin pystyt. Ehkä jo pian sinut toivotetaan tervetulleeksi Ukkosjyrkänteen suureen kaupunkiin. Sitä ennen sinun on kuitenkin näytettävä taitosi isälleni, päällikkö Hawkwindille.$b$bTäällä Punapilven ylätasangolla olemme ylpeitä metsästystaidoistamme. Me taurenit metsästämme sekä tarpeeseen että huviksemme. Lihavarastomme ovat käyneet vähiin, ja tarvitsemme sulkia vaatteisiin. Metsästä lähistön tasankojuoksijoita ja näytä taitosi täydentämällä kylän varastoja.",
+        "9e7e8aea4ed5e3f6329e": "Narachen taurenit kiittävät sinua, $n. Sinussa on paljon ainesta."
+      },
+      "summary": "Grull Hawkwind pyytää tuomaan Narachen leiriin 7 tasankojuoksijan sulkaa ja 7 palaa tasankojuoksijan lihaa.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.2b3df2008d6ce3d49881": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9b9e8e23731b6990bd93": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9e7e8aea4ed5e3f6329e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous avez un air prometteur, et vous allez avoir l'occasion de prouver votre valeur au sein de la tribu. Peut-être le jour est-il proche où l'on vous accueillera dans la grande ville de Thunder Bluff. Mais avant, vous devrez démontrer votre valeur à mon père, le Chef Hawkwind.\n\nIci, à la Mesa de Nuage rouge, nous sommes fiers de nos talents de chasseurs. Les taurens chassent par nécessité et par goût du sport. Notre stock de viande a diminué et nous avons besoin de plumes pour nos vêtements. Chassez les trotteurs des plaines du voisinage et faites vos preuves en réapprovisionnant le village.",
       "dialogue": {

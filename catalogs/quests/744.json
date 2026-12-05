@@ -326,6 +326,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "2891d50b437c9f961e70": "Tästä päähineestä tulee varmasti hieno lahja veljelleni.",
+        "7a74bf52c5cc9eb0c43d": "Kiitos avustasi, $N.$B$BOsuuteni veljeni seremoniassa on lähes hoidettu. Minun on enää annettava hänelle päähine ja oltava paikalla todistamassa seremoniaa.",
+        "ac979b6d59210759ed46": "$N, veljeni astuu pian päällikkö Bloodhoofin eteen, ja minulla on kunnia valmistaa hänelle päähine.$B$BOlisiko sinusta apua sillä välin, kun parkitsemani nahkahihnat valmistuvat? En ehdi etsiä tarpeeksi sulkia. Keräisitkö niitä lisää?$B$BSopivan kokoisia sulkia löytyy harpyijoilta kaukana Ukkosjyrkänteen pohjois- ja luoteispuolella. Tarvitsen enää kuusi taivaansinistä ja kuusi pronssinsävyistä sulkaa, niin päähine on valmis."
+      },
+      "summary": "Kerää 6 taivaansinistä sulkaa ja 6 pronssinsävyistä sulkaa. Vie ne Eyahn Eagletalonille Ukkosjyrkänteelle.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.2891d50b437c9f961e70": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.7a74bf52c5cc9eb0c43d": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ac979b6d59210759ed46": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "{name}, mon frère doit bientôt se présenter devant le chef Sabot-de-Sang et il est de mon devoir de lui faire une coiffe digne de ce nom.\n\nJe voudrais vous demander une faveur, pendant que je finis de tanner ces lanières de cuir. Je n'ai, hélas, pas eu le temps de collecter suffisamment de plumes et je me demandais si vous pouviez en rassembler quelques-unes pour moi ?\n\nVous pouvez trouver des plumes de bonne taille sur les harpies qui vivent loin au nord et au nord-ouest des Pitons-du-Tonnerre. Je n'ai besoin que de six plumes d'azur et de six plumes de bronze.",
       "dialogue": {

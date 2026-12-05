@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Tasankopuuman reisiluu",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Fémur de puma des basses plaines",
       "translationMetadata": {

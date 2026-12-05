@@ -321,6 +321,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie 8 syöksylinnun komeaa sulkaa Harken Windtotemille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Le rapace est un oiseau rusé, difficile à trouver et à chasser, qui plus est. Une collection de plumes de rapace est signe d'intelligence et de détermination pour un chasseur.\n\nSi vous êtes prêt à entreprendre ce travail, pénétrez les plaines et chassez les rapaces.\n\nRapportez-moi leurs plumes et faites honneur à votre clan.\n\nVous trouverez les rapaces partout dans Mulgore, mais vos yeux doivent être affûtés pour les localiser et vos jambes, agiles pour les attraper.",
       "dialogue": {

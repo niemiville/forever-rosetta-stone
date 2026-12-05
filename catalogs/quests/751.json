@@ -262,6 +262,32 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "52317af4bb35dc32ceaa": "Venture-yhtiö tosiaan yrittää ryövätä luonnonvaramme. Hyvä, että saimme varmuuden. Nyt meidän on tehtävä asialle jotakin.",
+        "60698d38febd08511e1c": "Tervehdys, $n. Oletko saanut selville jotakin uutta Venture-yhtiön suunnitelmista ja toiminnasta kotimaassamme?$b$bJos he aikovat riistää maatamme muiden maiden tavoin, esisoturimme tekevät siitä nopeasti lopun."
+      },
+      "summary": "Palauta Venture-yhtiön asiakirjat Morin Cloudstalkerille Verisorkan kylän lähistölle.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.52317af4bb35dc32ceaa": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.60698d38febd08511e1c": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "L'ouverture de la caisse révèle un assortiment de minerais divers, soigneusement empaquetés. Ceci est une preuve supplémentaire de l'activité minière de la KapitalRisk dans Mulgore. Sur les minerais, vous récupérez des rouleaux de papier, étroitement ficelés.\n\nLa-haut, dans les collines, vous pouvez presque entendre les bruits des outils de forage qui fendent les roches et voir la fumée des gigantesques feux d'alimentation.",
       "dialogue": {

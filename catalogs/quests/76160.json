@@ -326,6 +326,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Kerää 8 Tuulivihan käpyä Ukkosjyrkänteen pohjoispuolelta ja jauha ne huhmareella ja survinmännällä. Vie seos Boarton Shadetotemille Ukkosjyrkänteelle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Votre talent porte peut-être sur le poison plutôt que sur les déguisements. Les harpies au nord nichent dans un arbre qui produit une résine à la toxicité puissante. Ramassez les pommes de résineux tombées autour des nids, puis broyez-les pour produire un onguent. Appliqué sur une lame, il brûlera les blessures de votre adversaire et transformera son sang en sel.",
       "dialogue": {

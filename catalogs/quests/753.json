@@ -319,6 +319,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "918ceef653b93e29b84f": "Olen kulkenut elämässäni monia polkuja, eivätkä nämä vanhat jalat enää kanna kuten ennen. Pystyn silti hoitamaan velvollisuuteni heimoa kohtaan. Joskus vanhalta naiselta vain kuluu niihin hieman enemmän aikaa.$b$bSinussa taas näyttää olevan intoa, $c. Katsotaanpa, mihin nuoruuden tarmosi riittää. Ota vesikannu kaivolta ja vie se pojalleni, päällikölle, Narachen leiriin.$b$bMuista, että vaatimattominkin teko voi ansaita vanhimpien arvostuksen.",
+        "aaac096d66308f879863": "Toit kannun takaisin kantaäidin pyynnöstä, näemmä.$b$bAutat muita auliisti ja huolehdit Narachen leirin taureneista. Uskon, että heimo saa vielä olla sinusta ylpeä Ukkosjyrkänteellä.",
+        "c877faeb763341f7e0e1": "Näytät palanneen tasangoilta. Kuuluuko kantaäiti Hawkwindista mitään?"
+      },
+      "summary": "Ota kaivolta vesikannu.\n\nVie kannu päällikkö Hawkwindille Narachen leiriin, joka sijaitsee kaivosta luoteeseen.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.918ceef653b93e29b84f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.aaac096d66308f879863": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c877faeb763341f7e0e1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "J'en ai vu et parcouru du pays, dans ma vie. Ces jambes fatiguées n'ont plus la vigueur d'antan, mais je peux encore servir la tribu... en prenant le temps qu'il faut.\n\nVous avez l'air d'un de ces {class}s enthousiastes. Voici de quoi tester votre jeunesse et votre vitalité : prenez une cruche d'eau et apportez-la à mon fils, le Chef, à Camp Narache.\n\nRappelez-vous que même la tâche la plus humble peut parfois vous attirer la reconnaissance des aînés.",
       "dialogue": {

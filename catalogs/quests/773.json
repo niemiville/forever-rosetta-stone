@@ -262,6 +262,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Matkusta Punakallioille Ukkosjyrkänteen itäpuolelle ja puhu esi-isien hengelle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Pour gagner l'approbation des aînés de Thunder Bluff, vous devez désormais réussir le Rite de sagesse.\n\nMaintenant que vous avez achevé le Rite de vision, les esprits ancestraux des Rochers rouges vous donneront la bénédiction des ancêtres. Seuls ceux qui ont bu l'Eau des Prophètes accèdent à cette bénediction.\n\nVoyagez à l'est de Thunder Bluff, jusqu'aux Rochers rouges et cherchez l'Esprit ancestral, {name}.",
       "dialogue": {

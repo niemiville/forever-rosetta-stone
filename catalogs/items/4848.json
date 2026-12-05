@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Taistelukarjun kärsä",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Groin de sanglier de guerre",
       "translationMetadata": {

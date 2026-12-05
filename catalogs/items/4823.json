@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Näkijöiden vesi",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Eau des Prophètes",
       "translationMetadata": {

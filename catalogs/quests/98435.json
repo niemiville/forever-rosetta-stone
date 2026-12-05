@@ -266,6 +266,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie Thunderhornin raportti ylidruidi Hamuul Runetotemille Ukkosjyrkänteelle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Nos anciens des Pitons-du-Tonnerre doivent être informés de notre progression, merci pour votre aide.\r\n\r\nS’il vous plaît, apportez ceci à l’archidruide Hamuul Totem-Runique, aux Pitons-du-Tonnerre. Vous le trouverez sur la cime des Anciens, du côté est de la ville. Vous devrez prendre l’ascenseur pour entrer dans la ville, puis traverser les ponts pour l’atteindre.",
       "dialogue": {

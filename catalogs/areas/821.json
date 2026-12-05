@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Aaltoilevat tasangot",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Les plaines vallonnées",
       "translationMetadata": {

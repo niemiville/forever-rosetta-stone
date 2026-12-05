@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Harjasselän vyö",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Ceinture de Dos-hirsute",
       "translationMetadata": {

@@ -347,6 +347,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Käytä Villiharjan puhdistustoteemia Villiharjan kaivolla ja palaa sitten Mull Thunderhornin luo.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Votre purification des puits Sabot-d’Hiver et Corne-tonnerre est objet de discussion et de fierté parmi les esprits, jeune {name}. Le totem de Crin-Sauvage est construit, et le devoir vous appelle encore une fois.\n\nLe puits Crin-Sauvage se trouve au nord des Pitons-du-Tonnerre. Pratiquez-y le rituel ! Débarrassez la terre du poison des Gobelins. Que l’eau claire coule de nouveau !",
       "dialogue": {

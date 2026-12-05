@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Verisorkan kylä",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Sabot-de-Sang",
       "translationMetadata": {

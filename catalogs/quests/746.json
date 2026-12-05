@@ -319,6 +319,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "0f11688aaf29ec1413cd": "Kääpiöt valmistelevat kaivauksia luoteessa. He uskovat maan kätkevän salaisuuksia, ja niin se tekeekin. Maan kaivaminen ontoksi ja häpäiseminen ei kuitenkaan ole oikea tapa oppia siltä.$B$BKerää kääpiöiden kaivutyökalut, riko ne ja tuo rikkinäiset työkalut minulle.$B$BVoit rikkoa työkalut ahjolla. Ukkosjyrkänteellä on ahjo, mutta mikä tahansa ahjo käy, vaikka kääpiöiden leirissä.",
+        "14669ca4c262afc090cb": "Kiitos, $N. Tämä rauhoittaa Mulgoren eläimiä. Jos henget suovat, se opettaa kääpiöillekin, ettei maata kaivamalla päästä viisauteen.",
+        "b7fa54cdcae70987f643": "Hei, $N. Onko sinulla rikkinäiset työkalut? Kääpiöiden kaivaukset raivostuttavat Mulgoren kodot. Tämä häpäisy on pysäytettävä!"
+      },
+      "summary": "Kerää 5 malminetsijän hakkua.\n\nRiko hakut ahjolla, niin saat rikkinäisiä työkaluja.\n\nVie 5 rikkinäistä työkalua Baine Bloodhoofille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.0f11688aaf29ec1413cd": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.14669ca4c262afc090cb": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.b7fa54cdcae70987f643": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Il y a des nains qui préparent des fouilles au nord-ouest. Ils pensent que la terre abrite des secrets et ils ont raison. Mais creuser et souiller le pays n'est pas un bon chemin vers la sagesse.\n\nCollectez les outils de forage des nains, fracassez-les et revenez avec les outils brisés.\n\nVous ne pourrez détruire les outils que dans une forge. Vous en trouverez une à Thunder Bluff, bien que n'importe quelle forge (même une forge dans le camp des nains) suffise à la tâche.",
       "dialogue": {

@@ -348,6 +348,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "64132f47e5f0213bda2e": "Kuulin teostasi juuri äsken. Kaivon lähistön eläimet juovat jo ahnaasti sen vettä.$B$BOlet tehnyt suuren palveluksen maalle, $N. Samoin koko taurenien kansalle.",
+        "c326dc3c7b36f16f7464": "Älä viivyttele, $N. Talvikavion kaivo on puhdistettava!",
+        "d770eb5778236fca15e1": "Olen valmistanut toteemin Talvikavion kaivon puhdistamiseen. Vie se nyt kaivolle ja suorita puhdistusriitti. Löydät kaivon kaakosta, inhottavien hiisien vartioimana!$B$BTehtävä ei ole helppo, mutta se on tehtävä, jos mielimme vielä juoda kaivon vettä.$B$BOnnea matkaan, $N."
+      },
+      "summary": "Käytä Talvikavion puhdistustoteemia Talvikavion kaivolla ja palaa sitten Mull Thunderhornin luo.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.64132f47e5f0213bda2e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c326dc3c7b36f16f7464": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d770eb5778236fca15e1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "J’ai confectionné le totem pour purifier le puits Sabot-d’Hiver. Il vous faut maintenant l’apporter au puits et y pratiquer le rituel de purification. Vous trouverez le puits dans le sud-est, gardé par d’infects Gobelins !\n\nCe sera tout sauf une mission facile, mais vous devez réussir, si nous voulons un jour pouvoir boire de nouveau l’eau précieuse de ce puits.\n\nBonne chance à vous, {name}.",
       "dialogue": {

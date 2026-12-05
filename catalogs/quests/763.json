@@ -309,6 +309,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie Hawkwindin toteemi Baine Bloodhoofille Verisorkan kylään. Seuraa Narachen leiristä lähtevää tietä.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Il vous faut encore subir deux épreuves pour achever les Rites de la Terre-mère. Il est temps pour vous d'élargir votre expérience, {name}.\n\nVoyagez jusqu’à Sabot-de-Sang et trouvez le Chef, Baine Sabot-de-Sang, fils de Cairne. Là, vous devrez continuer votre périple et gagner l'approbation des aînés de Thunder Bluff.\n\nPortez ce totem à Baine ; il reconnaîtra mes gravures et vous aidera dans votre quête.\n\nSuivez la route hors de Camp Narache et hâtez vous. Ne vagabondez pas de-ci de-là, vous vous perdriez.",
       "dialogue": {

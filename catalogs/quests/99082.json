@@ -266,6 +266,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Pyydä päästä ylipäällikkö Cairne Bloodhoofin puheille Ukkosjyrkänteellä.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous défendez les vôtres avec beaucoup de bravoure. Allez au nord-ouest, aux Pitons-du-Tonnerre, notre grande cité dont l’ombre nous protège du soleil pendant la saison chaude, et sollicitez une audience auprès de mon père.\r\n\r\nC’est lui qui a mené l’assaut aux côtés du jeune chef de guerre Thrall pour reprendre possession de ces plaines et chasser les Centaures pour de bon. En tant que grand chef, il vous récompensera généreusement d’avoir fait honneur à son propre courage.\r\n\r\nVous devez prendre un ascenseur pour rejoindre le grand chef sur la cime centrale.",
       "dialogue": {

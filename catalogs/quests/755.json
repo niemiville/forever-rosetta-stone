@@ -262,6 +262,32 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "3f1b1fae9a2f66a588a9": "Lähettikö päällikkö Hawkwind sinut? Maaäidin riitteihin ryhtyminen ei ole mikään pieni asia…",
+        "b4618d25db0d9f2edde3": "Autat Narachen taureneita vaatimattomissakin tehtävissä ja opit mielelläsi uutta. Ne ovat jaloja piirteitä, $n. Uskon, että vielä koittaa päivä, jolloin koko Ukkosjyrkänne ylistää sinua. Sinusta tulee suuri $c.$b$bSitä ennen sinun on lähdettävä suorittamaan kolmea Maaäidin riittiä.$b$bEnsimmäinen koitos on Voiman riitti. Mene näkijä Graytonguen luo ja kerro hänelle, että päällikkö Hawkwind lähetti sinut.$b$bNäkijä asuu kukkuloiden suojassa aivan Narachen leirin eteläpuolella."
+      },
+      "summary": "Mene näkijä Graytonguen luo kukkuloille aivan Narachen leirin eteläpuolelle.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.3f1b1fae9a2f66a588a9": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.b4618d25db0d9f2edde3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "La volonté dont vous avez fait preuve en acceptant cet humble travail pour les taurens de Narache, ainsi que votre goût pour l'apprentissage révèlent la noblesse de votre caractère, {name}. Je suis sûr qu'un jour vous serez connu à Thunder Bluff comme l'un des {class}s les plus valeureux.\n\nAvant cela, vous serez mis à l'épreuve des trois Rites de la Terre-mère.\n\nLa première épreuve est le Rite de force. Allez voir le Prophète Graytongue et dites-lui que le Chef Hawkwind vous envoie.\n\nVous trouverez la demeure du Prophète directement au sud de Camp Narache.",
       "dialogue": {

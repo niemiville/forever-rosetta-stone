@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Preeriasuden sydän",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Coeur de loup des prairies",
       "translationMetadata": {

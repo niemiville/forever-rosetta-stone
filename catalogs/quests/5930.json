@@ -336,6 +336,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Etsi suuri karhunhenki Kuunlehdon luoteisosasta ja kuuntele, mitä se kertoo karhun luonnosta. Palaa sitten Dendrite Starblazen luo Kuunlehdon Yösuojaan.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Au nord-ouest de Reflet-de-Lune se trouve la maison d'un être sage et noble que nous appelons l'esprit du Grand ours. Il a été le professeur particulier de tous les druides et leur mentor pour leur première approche de la compréhension naturelle de l'ours. A un moment, tous les druides cherchent la sagesse de l'esprit et vous ne ferez pas exception.\n\nAllez voir l'esprit du Grand ours maintenant et prenez son enseignement. Quand il sera satisfait de vous, revenez me voir à Havrenuit. Nous verrons alors si vous avez vraiment profité de ses leçons.",
       "dialogue": {

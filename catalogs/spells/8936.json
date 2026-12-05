@@ -198,6 +198,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Palauttaa $s2 terveyspistettä $t2 s välein.",
+      "description": "Palauttaa liittolaiselle heti $s1 terveyspistettä ja ajan myötä vielä $o2 terveyspistettä. Jälkivaikutuksen kesto: $d.",
+      "name": "Jälleenkasvu",
+      "rank": "Taso 1",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Rend $s2 points de vie toutes les $t2 secondes.",
       "description": "Soigne une cible amie pour $s1 puis pour $o2 points supplémentaires pendant $d.",

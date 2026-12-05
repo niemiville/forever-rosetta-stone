@@ -262,6 +262,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie Narachen leirin lahjakuponki Vorn Skyseerille.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Bienvenue dans World of Warcraft !\n\nEn gage de remerciement spécial pour avoir acheté World of Warcraft Collector's Edition, apportez ce bon à Vorn Skyseer au Camp Narache. On vous remettra alors un cadeau : un petit compagnon pour se joindre à vous dans votre quête d’aventure et de gloire.\n\nMerci encore, et bon séjour dans World of Warcraft !",
       "dialogue": {

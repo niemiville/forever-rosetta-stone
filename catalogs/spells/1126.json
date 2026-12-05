@@ -197,6 +197,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Lisää panssaria $s1 pistettä.",
+      "description": "Lisää liittolaisen panssaria $s1 pistettä. Kesto: $d.",
+      "name": "Villin luonnon merkki",
+      "rank": "Taso 1",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Augmente l'Armure de $s1.",
       "description": "Augmente de $s1 l'Armure de la cible amie pendant $d.",

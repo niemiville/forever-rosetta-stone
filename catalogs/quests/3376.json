@@ -322,6 +322,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie päällikkö Sharptusk Thornmantlen pää soturi Windfeatherille Punapilven ylätasangolle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "{name}, j'ai entendu parler de vous. Peut-être saurez-vous nous venir en aide là où d'autres ont échoué.\n\nNous, taurens, avons fait de cette terre notre foyer. Mais cela n'a pas été sans pertes. Les hurans Dos-hirsute, du ravin de Roncelame, menés par leur chef Brochaigu Mantépine, nous accablent sans cesse. Je vous demande de me rapporter la tête de leur chef !\n\nVous pourrez le trouver dans le ravin, à l'est, dans leur village de fortune.",
       "dialogue": {

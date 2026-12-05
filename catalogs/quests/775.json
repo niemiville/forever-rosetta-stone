@@ -262,6 +262,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Puhu Cairne Bloodhoofille Ukkosjyrkänteellä.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous allez maintenant être révéré dans notre grande ville. Chaque {race} qui passe avec succès les Rites de la Terre-mère a droit à cet honneur.\n\nPour votre quête finale, trouvez notre noble chef, Cairne Sabot-de-Sang, qui demeure au sommet de la plus haute mesa de Thunder Bluff.",
       "dialogue": {

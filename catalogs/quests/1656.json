@@ -310,6 +310,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie turkisnyytti majatalonpitäjä Kauthille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "{name}, s'il vous plaît, je vous en supplie, pouvez-vous m'aider ? Je n'ai pas fini ce que j'ai à faire ici sur le Plateau – je suis au milieu de mon rite de force – et mon père veut que je livre ces fourrures à l'auberge de Sabot-de-Sang.\n\nJe ne suis pas suffisamment reposée pour finir mon rite et faire ce que mon père m'a demandé. Cela vous embêterait-il d'y aller pour moi ?\n\nL'auberge est agréable et c'est l'endroit parfait pour se reposer après un long voyage. Vous en conviendrez lorsque vous l'aurez vue.",
       "dialogue": {

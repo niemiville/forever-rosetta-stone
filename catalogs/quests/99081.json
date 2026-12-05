@@ -266,6 +266,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie pitkänkulkija Malahin raportti soturi Wildrunnerille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous apercevez un camp de Centaures fraîchement installé dont l’emplacement correspond à la direction des flèches qui ont transpercé le dos de Malah. Le camp est animé, ce qui suggère qu’un petit groupe de pilleurs est entré en Mulgore.\r\n\r\nLa longue-marche tient un rapport dans sa main. Le brave Course-Sauvage sera intéressé de connaître le sort de Malah et l’identité de ses bourreaux.",
       "dialogue": {

@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Karkea lanka",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Bobine de fil grossier",
       "translationMetadata": {

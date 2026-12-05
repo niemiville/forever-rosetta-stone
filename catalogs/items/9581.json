@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Vihreä viesti",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Note verdoyante",
       "translationMetadata": {

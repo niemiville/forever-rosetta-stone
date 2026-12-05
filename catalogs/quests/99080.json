@@ -335,6 +335,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Surmaa 6 Galak-kentauria ja 4 Galak-esisoturia. Vie ryöstäjä Herakin pää Baine Bloodhoofille.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Écoutez attentivement mes paroles : nous ne céderons pas un seul brin d’herbe aux Centaures.\r\n\r\nNous ne pouvons pas les laisser attaquer notre village. Allez à leur camp tout de suite, avant qu’ils n’aient eu l’occasion de se reposer. Tuez-les tous, et empêchez-les de s’échapper vers les Tarides pour appeler des renforts.\r\n\r\nSi vous trouvez le Centaure chef du groupe, apportez-moi sa tête ; qu’elle serve d’avertissement aux autres misérables qui oseraient fouler notre terre ancestrale.",
       "dialogue": {

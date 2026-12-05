@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Tuuliraivon harjanne",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Crête des Furies-des-vents",
       "translationMetadata": {

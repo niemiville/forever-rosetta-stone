@@ -328,6 +328,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Surmaa 14 Venture-yhtiön työntekijää ja 6 Venture-yhtiön työnjohtajaa Morin Cloudstalkerille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Ceci explique l'accroissement des effectifs et des équipements de la KapitalRisk à Mulgore. Ces gobelins... leur nombre augmente bien trop vite. Comme on dit : quand on montre quelque chose à un gobelin, les bruits de la monnaie et du profit ne tardent pas à retentir.\n\nLes avides petites créatures... malheureusement pour eux, nous, les taurens, ne permettrons pas à leur entreprise de se développer sur nos terres. Allez à leur mine, au nord de la caravane dévastée, et portez leur un message.",
       "dialogue": {

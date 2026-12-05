@@ -116,6 +116,24 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Tauren",
+      "nameFemale": "Tauren",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "nameFemale": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Tauren",
       "nameFemale": "Tauren",

@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Kodokallio",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Rocher des kodos",
       "translationMetadata": {

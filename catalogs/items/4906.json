@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Sadekulkijan saappaat",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Bottes de pluie",
       "translationMetadata": {

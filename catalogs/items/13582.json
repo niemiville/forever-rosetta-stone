@@ -117,6 +117,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Zerglingin talutushihna",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous apprend à invoquer cette mascotte.",
       "name": "Laisse de zergling",

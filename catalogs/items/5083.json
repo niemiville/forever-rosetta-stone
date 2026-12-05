@@ -117,6 +117,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Kaava: kodonnahkalaukku",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous apprend à confectionner un Sac en peau de kodo.",
       "name": "Patron : Sac en peau de kodo",

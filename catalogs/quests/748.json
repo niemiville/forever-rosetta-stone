@@ -325,6 +325,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "2791e5428ab0946cd9db": "Hyvin tehty, $N. Otan nämä vastaan ja sidon niiden voiman puhdistustoteemiin.",
+        "3a6a5d9a277eb8fee6ed": "Hiidet ja niiden kätyrit ovat saastuttaneet pyhät kaivomme! Tämä ei voi jatkua.$B$BMinun on tehtävä jokaista kaivoa varten puhdistustoteemi. Sinä viet toteemin kaivolle ja suoritat puhdistusriitin.$B$BEnsiksi valmistamme puhdistustoteemin Talvikavion kaivolle. Tarvitsemme siihen maan apua. Metsästä preeriasusilta tassuja ja täysikasvuisilta tasankojuoksijoilta kynsiä. Löydät niitä lounaasta.$B$BTuo tassut ja kynnet minulle, $N.",
+        "9aa7148a8bd7bb0c24a3": "Saitko tassut ja kynnet, $N?"
+      },
+      "summary": "Vie 6 preeriasuden tassua ja 4 tasankojuoksijan kynttä Mull Thunderhornille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.2791e5428ab0946cd9db": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.3a6a5d9a277eb8fee6ed": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9aa7148a8bd7bb0c24a3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Des Gobelins et leurs serviteurs ont pollué nos puits sacrés ! Nous ne pouvons tolérer cela.\n\nPour assainir les puits, je dois créer un totem de purification que vous devrez porter au puits, afin de pratiquer le rituel pour le purifier.\n\nD’abord, nous allons fabriquer le totem de purification pour le puits Sabot-d’Hiver. Pour ce faire, la terre doit offrir son aide. Chassez des loups des prairies pour leurs pattes et des trotteurs des plaines adultes pour leurs serres. Vous les trouverez au sud-ouest.\n\nRevenez avec les pattes et les serres, {name}.",
       "dialogue": {

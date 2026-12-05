@@ -333,6 +333,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie preeriasuden sydän, tasankopuuman reisiluu, tasankojuoksijan suomu ja syöksylinnun kivipiira Maur Raincallerille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Mon grand-père m'a conté sa bataille avec la créature nommée Mazzranache. Il m'a parlé de ses yeux rouges, démoniaques, de ses serres aiguisées comme des rasoirs et de sa morsure venimeuse.\n\nJ'ai eu la malchance de rencontrer la bête tandis que je cheminais à travers les plaines. Elle était exactement comme mon grand-père me l'avait décrite ; elle m'a attaqué et m'a profondément mordu à l'épaule. Son poison coule à présent dans mes veines et j'aurais besoin d'ingrédients rares pour réaliser un antidote : un coeur de loup, un fémur de puma, une écaille de trotteur des plaines et un gésier de rapace.\n\nHâtez-vous, le temps m'est compté.",
       "dialogue": {

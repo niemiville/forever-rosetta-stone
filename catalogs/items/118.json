@@ -78,6 +78,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Pieni parannusjuoma",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Potion de soins mineure",
       "translationMetadata": {

@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Pronssinsävyinen sulka",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Plume en bronze",
       "translationMetadata": {

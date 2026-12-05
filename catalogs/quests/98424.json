@@ -236,6 +236,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Kerää työnjohtaja Fizsprocketin loput muistiinpanosivut Venture-yhtiön kaivoksesta ja vie ne Morin Cloudstalkerille Verisorkan kylän lähistölle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Une liasse de documents très abîmés est pliée dans la poche de poitrine de Vibrouage.\r\n\r\nIls semblent contenir des informations importantes qui pourraient être utilisées contre la KapitalRisk et ses opérations dans la région. Il serait sage de voir si vous pouvez trouver d’autres documents avant de retourner auprès de Morin Traqueur-de-Nuage.",
       "dialogue": {

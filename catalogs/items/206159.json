@@ -117,6 +117,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Venture Co:n valeasu",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Cela ne ressemble pas vraiment à un déguisement…",
       "name": "Déguisement de la KapitalRisk",

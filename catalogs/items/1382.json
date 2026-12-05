@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Kivinuija",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Masse de pierre",
       "translationMetadata": {

@@ -326,6 +326,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Kukista Chakuyak ja tuo hänen taljansa.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Au sein de la meute qui chasse dans les collines voisines, il est une louve des prairies qui s’avère extrêmement agressive. Nous l’avons baptisée Chakuyak. Elle est devenue une menace pour les gens venus d’autres contrées.\r\n\r\nElle rôde à l’ouest du lac Taureau-de-Pierre, où elle rôde parmi les arbres.\r\n\r\nÉliminez cette menace et rapportez-moi sa fourrure, et je parlerai de vous au chef en vantant vos mérites. Prenez garde, Chakuyak est très dangereuse ! Vous croiserez sans doute d’autres chasseurs qui la traquent, et vous aurez sans doute intérêt à faire équipe.",
       "dialogue": {

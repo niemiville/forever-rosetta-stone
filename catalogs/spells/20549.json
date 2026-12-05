@@ -195,6 +195,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Tainnutettu.",
+      "description": "Tainnuttaa enintään $i vihollista $a1 jaardin säteellä. Kesto: $d.",
+      "name": "Sotapolkaisu",
+      "rank": "Rotukyky",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Etourdi.",
       "description": "Etourdit jusqu'à $i ennemis dans une zone de $a1 mètres pendant $d.",

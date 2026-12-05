@@ -117,6 +117,24 @@
         }
       }
     },
+    "fiFI": {
+      "description": "Pakottaa kohteen hyökkäämään kimppuusi. Vaikutusta ei ole, jos kohde hyökkää jo sinua vastaan.",
+      "name": "Murahdus",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Provoque la cible et la force à vous attaquer. Aucun effet si la cible est déjà en train de vous attaquer.",
       "name": "Grondement",

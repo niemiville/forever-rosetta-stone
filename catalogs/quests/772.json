@@ -262,6 +262,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Juo näkijöiden vesi heimon nuotion äärellä Verisorkan kylässä. Kun näky ilmestyy, seuraa sitä.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous allez maintenant être confronté à l'Eau des Prophètes.\n\nQuand vous vous sentirez prêt, consommez-la en face du feu tribal. Une fois bue l'eau sacrée, la vision se matérialisera rapidement devant le feu.\n\nA ce moment-là, vous serez seul avec votre destin...",
       "dialogue": {

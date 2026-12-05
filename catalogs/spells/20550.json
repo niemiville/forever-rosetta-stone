@@ -157,6 +157,30 @@
         }
       }
     },
+    "fiFI": {
+      "description": "Lisää kokonaisterveyttä $s1 %.",
+      "name": "Sitkeys",
+      "rank": "Passiivinen rotukyky",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Total des points de vie augmenté de $s1 %.",
       "name": "Endurance",

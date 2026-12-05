@@ -290,6 +290,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Ahab Wheathoof pyytää sinua ruokkimaan rakkaan pentunsa, villiintyneen Kylen, Mulgoren Verisorkan kylässä.\n\nAnna Kylelle mureaa juoksijanlihaa ja palaa Ahab Wheathoofin luo.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Au secours, {name} ! Kyle, mon chiot adoré, s’est enfui ! Je suis certain qu’il erre encore dans Sabot-de-Sang, perdu et affamé.\n\nPourriez-vous le retrouver et le nourrir ? Après avoir mangé, il devrait se calmer et rentrer à la maison.\n\nVous devez trouver de la nourriture pour lui. Ce qu’il préfère, c’est la viande de trotteur bien tendre. Vous devriez tomber sur des trotteurs en abondance vers l’est. Chassez l’un d’eux et prenez sa viande pour Kyle. Quand vous verrez Kyle en ville, placez la viande devant vous et il viendra sûrement vers vous.",
       "dialogue": {

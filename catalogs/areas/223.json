@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Kivihärän järvi",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Lac Taureau-de-pierre",
       "translationMetadata": {

@@ -321,6 +321,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "c476b8e9baf19aace2a5": "Hyvin tehty, $N. Vaikutat valmiilta jatkamaan matkaasi. Olkoon tuuli aina selkäsi takana.",
+        "f27faec7076966515bb0": "Kiitos, että ehdit jutella kanssani, $N. Olen Ruul, soturi ja opettaja.$B$BOlet selvästi siinä iässä, että sinun on aika valmistautua koitoksiisi, jos aiot seikkailla kauemmas Mulgoresta.$B$BJos haluat koetella voimiasi, etsi ensin Tuulivihan harpyijat kaakosta. Ne pesivät vuorten rinteillä, kaukana tiestä.$B$BNe ovat ikiaikaisia vihollisiamme täällä Mulgoressa. Niitä vastaan saat selville, mihin pystyt.",
+        "f3218eccf3ae0ed4b005": "Tuulivihan harpyijat ovat hengenvaarallisia vastustajia. Taisteluintoa suurempi niillä on vain tuoreen lihan himo."
+      },
+      "summary": "Vie 8 Tuulivihan kynttä Ruul Eagletalonille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.c476b8e9baf19aace2a5": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f27faec7076966515bb0": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f3218eccf3ae0ed4b005": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Merci de prendre le temps de me parler, {name}. Je suis Ruul, guerrier et professeur.\n\nVous avez atteint l'âge où il vous faut vous préparer à de dures épreuves si vous comptez vous aventurer hors de Mulgore.\n\nSi vous voulez éprouver votre force, commencez par aller chasser les harpies Furie-des-vents au sud-est. Elles nichent le long des crêtes des montagnes, loin de la route.\n\nElles sont l'un de nos ennemis naturels, ici en Mulgore. Les affronter éprouvera vos compétences.",
       "dialogue": {

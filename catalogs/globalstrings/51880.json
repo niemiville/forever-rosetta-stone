@@ -55,6 +55,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Kaikki tavoitteet",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Tous les objectifs",
       "translationMetadata": {

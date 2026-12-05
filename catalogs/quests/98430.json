@@ -302,6 +302,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Auta Perith Stormhoofia pakenemaan Kalvasharjan kalliolta ja kerro Cairne Bloodhoofille Ukkosjyrkänteellä, että Perith on turvassa.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Bien le bonjour, {class}. Qu’est-ce qui vous amène dans les profondeurs d’un endroit si sombre et violent ?\r\n\r\nLe grand chef Cairne Sabot-de-Sang m’a confié la difficile tâche d’améliorer nos relations avec les Gnolls installés ici. Les autres volets de ma mission doivent rester secrets, comme tout ce qui a trait aux longues-marches, les fidèles éclaireurs de notre chef.\r\n\r\nJe peux uniquement vous révéler que la réponse à nos efforts diplomatiques s’est avérée d’une grande brutalité. Je crains que les Gnolls fassent de moi leur festin du soir si vous ne m’aidez pas à fuir.\r\n\r\nVous en sentez-vous capable ?",
       "dialogue": {

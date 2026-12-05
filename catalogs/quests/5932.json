@@ -261,6 +261,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Palaa Ukkosjyrkänteelle ja puhu Turak Runetotemille Vanhimpien kukkulalla.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Le temps est venu pour nous de nous séparer. La mise en pratique des leçons que vous avez apprises vous ramènera vers la personne qui vous a demandé de venir me voir. Bien que les taurens passent pour novices dans les voies de Cénarius, Turak Runetotem est en totale harmonie avec la nature. Écoutez attentivement ses instructions et vous aurez achevé vos premières leçons en tant que protecteur de l’équilibre naturel.\n\nPartez maintenant. Nous nous reverrons bientôt.",
       "dialogue": {

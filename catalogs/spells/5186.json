@@ -157,6 +157,30 @@
         }
       }
     },
+    "fiFI": {
+      "description": "Palauttaa liittolaiselle $s1 terveyspistettä.",
+      "name": "Parantava kosketus",
+      "rank": "Taso 2",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Rend $s1 points de vie à une cible alliée.",
       "name": "Toucher guérisseur",

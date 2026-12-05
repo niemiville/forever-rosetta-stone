@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Taistelukarjun kylki",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Flanc de sanglier de guerre",
       "translationMetadata": {

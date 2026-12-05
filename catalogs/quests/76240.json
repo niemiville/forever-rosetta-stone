@@ -325,6 +325,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Osta tai pyydä raaka kiiltävä pikkukala ja fileoi se veitsisarjalla Boarton Shadetotemin edessä Ukkosjyrkänteellä.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "J’ai une dernière idée qui pourrait bien nous mettre sur la voie du succès. Je reste persuadé que vous cachez un certain talent, mais tentons cette fois de le révéler de façon un peu moins directe.\r\n\r\nAllez vous procurer un goujon brillant cru et rapportez-le-moi. Prenez ces dagues, nettoyez-le et levez-en les filets. Ne vous posez pas trop de questions, laissez simplement parler votre instinct.",
       "dialogue": {

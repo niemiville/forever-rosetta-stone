@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Välähdyspanos",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Bille d'éclair",
       "translationMetadata": {

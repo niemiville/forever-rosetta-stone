@@ -324,6 +324,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Hiivi Venture-yhtiön kaivokseen Ukkosjyrkänteen kaakkoispuolelle ja kerää räjäytystarvikkeiden kärryistä 5 seaforium-räjähdyspanosta. Vie ne Boarton Shadetotemille Ukkosjyrkänteelle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Je sens que vous possédez un talent caché pour la subtilité, {class}. Utilisez ce masque pour vous infiltrer dans la mine voisine de la KapitalRisk et voler des provisions. Le déguisement ne sera peut-être pas convaincant, mais un voleur ou une voleuse de talent peut échapper aux gardes avec un sourire conquérant et une diversion bien choisie. Je pense que vous en êtes également capable.",
       "dialogue": {

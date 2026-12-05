@@ -325,6 +325,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Kerää 2 kaivokiveä ja 2 meripihkajyvää ja vie ne Zarlman Two-Moonsille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Pour passer le Rite de vision, vous devez collecter les ingrédients nécessaires à la réalisation de l'Eau des Prophètes.\n\nJ'aurai besoin de Pierres de puits, qui se trouvent autour des puits, à Mulgore. Je les combinerai aux pommes de pin, qui tombent des arbres majestueux de notre pays.\n\nCes ingrédients sont porteurs de grands principes magiques ; quand vous en consommerez les décoctions devant le feu tribal, leurs essences vous donneront une vision. Suivez-la et vous accéderez à l'étape suivante de votre quête sacrée.",
       "dialogue": {

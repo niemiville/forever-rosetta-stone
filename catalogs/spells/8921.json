@@ -197,6 +197,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "$w1 pistettä arkaanista vahinkoa $t1 s välein.",
+      "description": "Aiheuttaa viholliselle heti $s2 pistettä arkaanista vahinkoa ja lisäksi $o1 pistettä arkaanista vahinkoa. Lisävahingon kesto: $d.",
+      "name": "Kuutuli",
+      "rank": "Taso 1",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "$w1 $lpoint:points; de dégâts des arcanes toutes les $t1 s.",
       "description": "Brûle l'ennemi et lui inflige $s2 points de dégâts des Arcanes, puis $o1 points de dégâts des Arcanes supplémentaires en $d.",

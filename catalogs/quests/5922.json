@@ -211,6 +211,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Matkusta Kuunlehtoon loitsulla Siirtyminen: Kuunlehto. Puhu perillä Dendrite Starblazelle Yösuojan kylässä.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Tous les druides sont les bienvenus sur les terres sacrées de Reflet-de-Lune, taurens ou elfes de la nuit. Le gardien Remulos – le gardien de Reflet-de-Lune – surveille de près tous les druides qui hivernent ici. Maintenant que vous apprenez la voie de la Griffe, je vous enseignerai le charme qui pourra vous transporter là-bas. Utilisez-le chaque fois que vous chercherez la connaissance ou la consolation de Reflet-de-Lune.\n\nPour votre première leçon, allez à Reflet-de-Lune et parlez à Dendrite Starblaze, à Havrenuit, du chemin sur lequel vous vous engagez maintenant. Bonne chance, jeune druide.",
       "dialogue": {

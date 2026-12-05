@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Tasankometsästäjän rannesuojat",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Garde-poignets de chasseur des plaines",
       "translationMetadata": {

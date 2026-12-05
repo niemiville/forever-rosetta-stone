@@ -214,6 +214,26 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "629edcaa738776c6c9e4": "Muutama päivä sitten löysimme Venture-yhtiön vartioidun karavaanin Kivihäränjärven pohjoisrannalta. Olimme menettäneet kaksi toveriamme aiemmassa taistelussa, joten kävimme viipymättä karavaanin kimppuun ja tuhosimme sen.$b$bJätimme tarvikelaatikot sinne, sillä luulimme tulen tuhoavan kaiken arvokkaan. Palaneiden vaunujen lähellä on kuitenkin nähty Venture-yhtiön romunkerääjiä, joten ehkä erehdyimme.$b$bVoisitko mennä karavaanille ja tutkia laatikot?"
+      },
+      "summary": "Morin Cloudstalker pyytää sinua tutkimaan tarvikelaatikon sisällön ryöstetyn karavaanin luona.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.629edcaa738776c6c9e4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Il y a quelques jours, nous avons intercepté une caravane de la KapitalRisk qui se déplaçait sous escorte sur les rives du lac Taureau-de-pierre. Nous avions déjà perdu deux des nôtres dans une bataille antérieure ; aussi avons-nous attaqué sans hésiter. La caravane fut dévastée.\n\nNous avons laissé leurs caisses de provisions sur place, pensant que nos torches détruiraient toute chose de valeur. Mais comme des sauveteurs de la KapitalRisk ont été repérés à côté des caisses brûlées, il se peut que nous nous soyons trompés.\n\nPeut-être pourriez-vous aller sur place et examiner le contenu de ces caisses.",
       "dialogue": {

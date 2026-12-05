@@ -265,6 +265,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Etsi pitkänkulkija Malah Longwind Verisorkan kylän itäpuolelta, Mulgoren rajan tuntumasta.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Les longues-marches sont les éclaireurs les plus fiables de notre peuple. Ils sont entièrement dévoués au grand chef et à personne d’autre, mais le jeune Baine fait parfois appel à leur aide.\r\n\r\nC’est le cas aujourd’hui. Il y a trois jours, la longue-marche Malah a été envoyée près de nos frontières, à l’est, et elle n’est pas revenue depuis. Dans ces circonstances, il est de notre devoir de nous assurer qu’elle est saine et sauve.\r\n\r\nJe dois protéger le village. Prouvez-moi votre valeur et retrouvez Malah. Vous la reconnaîtrez à son bandeau et son bâton à plumes, emblèmes des longues-marches.",
       "dialogue": {

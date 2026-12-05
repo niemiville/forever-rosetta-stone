@@ -197,6 +197,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Saamasi lähitaisteluvahinko kietoo vihollisen juuriin.",
+      "description": "$n $Lseuraava sinuun osuva lähitaisteluhyökkäys:seuraavaa sinuun osuvaa lähitaisteluhyökkäystä; $Lkietoo:kietoo; hyökkääjän juuriin (Kietovat juuret, taso 1). Voit käyttää loitsua myös muuttuneessa muodossa. Kesto: $d.",
+      "name": "Luonnon ote",
+      "rank": "Taso 1",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Les dégâts que vous subissez en mêlée immobilisent l’adversaire.",
       "description": "Les prochaines attaques en mêlée qui touchent le lanceur ou la lanceuse infligent Sarments (rang 1) au personnage attaquant ($n fois). Ce sort peut être lancé sous une autre forme. Dure $d.",

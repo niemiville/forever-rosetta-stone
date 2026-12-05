@@ -218,6 +218,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie savuava suitsuke An'shen ja Mu'shan pyhätölle kaakkoisille kukkuloille ennen kuin se palaa tuhkaksi kymmenessä minuutissa!",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Contrairement aux éléments, le soleil et la lune, An’she et Mu’sha, ne sont pas de notre monde. Pourtant, ils nous donnent la vie, nous guident et sont source d’espoir.\r\n\r\nNous rendons hommage aux esprits de ce monde, et il en va de même pour les jumeaux.\r\n\r\nSi vous voulez leur rendre hommage, prenez cet encens fumant et portez-le jusqu’au sanctuaire dans les collines situées au sud-est, surplombant la mesa, au sud des Hurans. Dépêchez-vous, vous devez arriver au sanctuaire avant que l’encens n’ait fini de brûler.\r\n\r\nEt évitez de le mouiller !",
       "dialogue": {

@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Kytevän suitsukkeen pussi",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Sachet d’encens fumant",
       "translationMetadata": {

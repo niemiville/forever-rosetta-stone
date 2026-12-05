@@ -117,6 +117,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Kaivostoimintaa aloittelijoille",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Ce livre explique le minage en utilisant uniquement les mille mots les plus courants.",
       "name": "Le Minage pour les nuls",

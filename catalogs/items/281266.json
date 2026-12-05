@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Turkisvyö",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Ceinture à fourrure",
       "translationMetadata": {

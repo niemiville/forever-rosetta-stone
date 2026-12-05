@@ -321,6 +321,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Tarunvartija Raintotem pyytää sinua surmaamaan 8 Harjasselän tunkeilijaa Punakallioilla.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Seuls les plus vaillants taurens sont enterrés aux Rochers rouges, notre terre funéraire sacrée. C'est un honneur accordé aux grands guerriers qui ont aidé à construire et à défendre Thunder Bluff et à ceux qui ont donné leur vie pour le bien de leur tribu et de leurs chefs.\n\nMais il apparaît qu'un infâme danger menace notre terre sacrée. Un groupe d'Intrus Dos-hirsute ravage le cimetière et je suis trop vieux et trop faible pour les repousser.\n\nIls doivent pourtant être chassés sans pitié, {name}.",
       "dialogue": {

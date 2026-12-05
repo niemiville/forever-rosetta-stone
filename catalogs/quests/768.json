@@ -321,6 +321,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie 12 palaa ohutta nahkaa Veren Tallstriderille Ukkosjyrkänteelle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Salut, mon jeune ami ! Votre oeil brille d'une flamme farouche et je vois que vous avez hâte de retourner dans les plaines pour chasser. Puissiez-vous faire l'honneur de votre clan !\n\nJe travaille les peaux de bêtes ; j'en fais des vêtements et des armures pour les gens de Thunder Bluff.\n\nSi vous alliez chassez des bêtes et m'en rapportiez les peaux, je pourrais vous confectionner quelque chose.",
       "dialogue": {

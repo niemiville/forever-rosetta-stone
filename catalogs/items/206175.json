@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Mäntyvoide",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Onguent de pin",
       "translationMetadata": {

@@ -302,6 +302,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie pitkänkulkija Malahin raportti Baine Bloodhoofille.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Baine Sabot-de-Sang est à la tête de notre village. Il doit être informé de cette incursion au plus vite.\r\n\r\nApportez-lui le rapport de la longue-marche Malah. Vous le trouverez au centre du village.\r\n\r\nHâtez-vous, il n’y a pas de temps à perdre !",
       "dialogue": {

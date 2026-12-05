@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Skornin vasara",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Marteau de Skorn",
       "translationMetadata": {

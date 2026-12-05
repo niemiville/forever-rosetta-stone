@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Demonin arpeuttama viitta",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Cape griffée par les démons",
       "translationMetadata": {

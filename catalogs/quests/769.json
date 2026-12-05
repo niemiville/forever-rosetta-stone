@@ -325,6 +325,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie 4 palaa ohutta nahkaa ja 4 kerää karkeaa lankaa Veren Tallstriderille Ukkosjyrkänteelle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Les kodos de Mulgore sont puissants et robustes, qualités que nous respectons beaucoup. Si vous savez travailler le cuir et souhaitez apprendre à confectionner un sac en peau de kodo, apportez-moi les fournitures nécessaires.\n\nFaites cela et je partagerai mes connaissances avec vous.",
       "dialogue": {

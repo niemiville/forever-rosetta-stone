@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Männynsiemenvoi",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Beurre de pignons de pin",
       "translationMetadata": {

@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Taivaanrannan harjanne",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Crête de Skyline",
       "translationMetadata": {

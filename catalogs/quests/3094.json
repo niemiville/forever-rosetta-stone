@@ -306,6 +306,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "0b68f9efb9f5e0b29029": "Hyvä, että tulit. Esi-isiemme henget ovat käyneet levottomiksi kautta Mulgoren ja sen rajojen tuolla puolen. En osaa sanoa, miksi. Sinun tehtäväsi on aina oppia kuuntelemaan luonnon henkiä ja toimia niiden edustajana. Pidä se mielessäsi.",
+        "45a09bcff0d3cfb28a96": "Vaikka meitä yhdistää sama side luontoon, älä odota yöhaltioilta lämmintä vastaanottoa. Ylpeys sumentaa yhä heidän katseensa, mutta se ei ole meidän huolemme. Keskity Maaäidin opetuksiin. Kun viisautesi karttuu, opetan sinulle kaiken, minkä tiedän.$B$BPoikkea luonani usein, $N. Saat nähdä, millaisia kykyjä Maaäiti suo hartaimmille seuraajilleen.",
+        "5567b9a331774b70f991": "Hetki sitten eräs sanansaattaja etsi sinua, $N. Taisi olla druidikouluttaja Gart, joka hänet lähetti. Jos tämä viesti on Gartilta, lukisin sen saman tien.\n"
+      },
+      "summary": "Lue Vihreä viesti ja puhu Gart Mistrunnerille Narachen leirissä.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.0b68f9efb9f5e0b29029": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.45a09bcff0d3cfb28a96": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.5567b9a331774b70f991": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Il y a quelques instants, une messagère était à votre recherche, {name}. Je crois qu’elle était envoyée par le Maître des druides, Gart. Si ce message est bien de Gart, je ne tarderais pas à le lire, à votre place.",
       "dialogue": {

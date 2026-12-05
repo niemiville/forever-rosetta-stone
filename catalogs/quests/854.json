@@ -262,6 +262,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Puhu Thorkille Risteyksessä, Karuilla mailla.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "J'avais prédit votre arrivée, jeune {class}. Bien que peut-être vous ne soyez plus si jeune.\n\nJe crois qu'il est temps de vous aventurer plus profondément dans ces terres. Je sens que vous êtes destiné à de grandes choses.\n\nC'est la Croisée que vous devez chercher à présent, dans la mesure où nos vies se sont mêlées à celles des orcs et qu'ils ont besoin de notre aide. Descendez cette route vers l'est et suivez-la vers le nord en direction de la Croisée. Trouvez Thork dans ses murs, il est béni par la Terre-mère.",
       "dialogue": {

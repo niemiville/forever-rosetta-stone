@@ -215,6 +215,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Etsi joku, joka tietää jotakin Aaveulvojasta.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Cette peau déchiquetée de Hurleur fantomatique porte toujours la terrible blessure reçue lors de la bataille des loups contre la Légion ardente.\n\nPeut-être quelqu'un à Sabot-de-Sang sait-il quelque chose au sujet de la malédiction du Hurleur fantomatique...",
       "dialogue": {

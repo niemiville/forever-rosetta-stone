@@ -155,6 +155,30 @@
         }
       }
     },
+    "fiFI": {
+      "description": "Kasvatat lähistöllä olevasta yrtistä toisen samanlaisen, jonka voit kerätä ilman yrtinkeruutaitoa.",
+      "name": "Viljely",
+      "rank": "Rotukyky",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous cultivez une herbe à proximité et créez un doublon que vous pouvez cueillir sans la compétence Herboristerie.",
       "name": "Culture",

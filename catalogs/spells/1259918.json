@@ -157,6 +157,30 @@
         }
       }
     },
+    "fiFI": {
+      "description": "Liikkumisnopeutesi kasvaa $s1 % jokaista $s2 liikkeellä vietettyä sekuntia kohti, enintään $s3 %. Paikalleen jääminen tai vahingon saaminen heikentää vaikutusta.",
+      "name": "Tasankojen juoksu",
+      "rank": "Passiivinen rotukyky",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Vous gagnez un bonus de $s1 % à la vitesse de déplacement toutes les $s2 s où vous êtes en mouvement, jusqu’à un bonus maximum de $s3 %. Cet effet se réduira si vous subissez des dégâts ou restez immobile.",
       "name": "Course dans les plaines",

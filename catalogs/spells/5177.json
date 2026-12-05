@@ -158,6 +158,30 @@
         }
       }
     },
+    "fiFI": {
+      "description": "Aiheuttaa kohteelle $s1 pistettä luontovahinkoa.",
+      "name": "Vihanpurkaus",
+      "rank": "Taso 2",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Inflige $s1 points de dégâts de Nature à la cible.",
       "name": "Colère",

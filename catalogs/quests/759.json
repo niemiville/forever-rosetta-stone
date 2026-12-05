@@ -322,6 +322,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie 8 preerian johtajasuden hammasta Mull Thunderhornille Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Il ne reste qu’un puits à purifier, appelé puits Crin-sauvage, d’après le clan du même nom. Pour nettoyer ce puits, nous aurons besoin des dents d’un redoutable prédateur : le loup alpha des prairies. Allez chasser ces loups au nord, puis revenez me voir lorsque vous en aurez fini.\n\nLes alphas rôdent souvent autour de notre majestueuse cité des Pitons-du-Tonnerre.",
       "dialogue": {

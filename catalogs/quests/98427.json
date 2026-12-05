@@ -323,6 +323,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie Clearcutterin avain Morin Cloudstalkerille Verisorkan kylän ulkopuolelle.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Le déchiqueteur dont parle l’une des pages… Je l’ai déjà aperçu lors de mes périples. Il est capable de raser une forêt en une fraction du temps qu’il faudrait pour le faire à la hache.\r\n\r\nDes clairières entières… foyers millénaires des enfants de la Terre-Mère… détruites en l’espace de quelques jours.\r\n\r\nNous ne laisserons pas notre demeure connaître le même sort, si près des terres où nos jeunes font leurs premiers pas.\r\n\r\n{name}, je dois vous demander de former un groupe, de retourner dans la mine au nord-est et de faire le nécessaire pour qu’il n’abatte plus aucun arbre.",
       "dialogue": {

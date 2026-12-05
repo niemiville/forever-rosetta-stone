@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Tuuliraivon kynsi",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Serre de Furie-des-vents",
       "translationMetadata": {

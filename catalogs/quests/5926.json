@@ -261,6 +261,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Puhu Turak Runetotemille Ukkosjyrkänteen Vanhimpien kukkulalla.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Excusez-moi...\n\nJ'ai entendu dire que Turak Runetotem voulait vous parler. Il semble que votre formation soit sur le point de prendre une nouvelle voie et qu'il veuille vous former personnellement. Turak est l'un des assistants des archidruides ; il a la réputation d’être sage et patient et il devrait bien vous former.\n\nIl est à Thunder Bluff, dans la tente principale du Cercle cénarien sur la Cime des Anciens.",
       "dialogue": {

@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Seremoniallinen heittokirves",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Tomahawk de cérémonie",
       "translationMetadata": {

@@ -262,6 +262,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Puhu Zarlman Two-Moonsille Verisorkan kylässä.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Réussir le Rite de vision, un des rites de la Terre-mère, vous attirera le respect des aînés de Thunder Bluff.\n\nNotre peuple a compris que la terre était pourvoyeuse de ressources. Pour faire l'expérience de la vision rituelle, vous devez parler au chef spirituel du village, Zarlman Deux-Lunes.",
       "dialogue": {

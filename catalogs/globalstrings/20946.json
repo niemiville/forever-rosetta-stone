@@ -55,6 +55,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Tehtävä suoritettu",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Quête terminée",
       "translationMetadata": {

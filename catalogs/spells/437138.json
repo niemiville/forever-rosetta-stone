@@ -158,6 +158,30 @@
         }
       }
     },
+    "fiFI": {
+      "description": "Herättää kuolleen pelaajan henkiin. Pelaajalla on herätessään $s1 terveyspistettä ja $q1 manapistettä. Loitsua ei voi käyttää taistelussa.",
+      "name": "Henkiinherätys",
+      "rank": "Taso 1",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Rappelle à la vie un personnage mort et lui rend $s1 $lpoint:points; de vie et $q1 $lpoint:points; de mana. Ce sort ne peut être lancé lorsque vous êtes en combat.",
       "name": "Ressusciter",

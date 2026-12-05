@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Kivinen heittokirves",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Tomahawk",
       "translationMetadata": {

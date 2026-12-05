@@ -339,6 +339,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Osta yrttinippu yrttikauppias Nidalta, nippu setrinoksia lumoustarvikemyyjä Natalta, jännelankaa nahkatyötarvikemyyjä Mahulta sekä seremonialliset tulukset ruoanlaittotarvikemyyjä Naalilta.\n\nYhdistä tarvikkeet ja sirottele suitsuke Metsästäjien kukkulan reunalta.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Qu’An’she vous bénisse, l’ami.\r\n\r\nLe peuple tauren a pour tradition de confier de l’encens aux vents, et j’espère que vous accepterez de rendre hommage à cette coutume.\r\n\r\nPour préparer l’encens, vous devrez acheter des herbes à Nida, du bois de cèdre à Nata, des fibres tendineuses à Mahu, sur la Côte centrale, ainsi que du silex et de l’amadou de cérémonie à Naal, sur la Côte supérieure. Une fois ces composants réunis, combinez-les, puis répandez l’encens depuis la falaise orientée au sud de la cime des Chasseurs.\r\n\r\nVous trouverez un tapis et de l’encens sur le lieu de la cérémonie.",
       "dialogue": {

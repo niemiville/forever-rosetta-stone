@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Päällikkö Sharptusk Thornmantlen pää",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Tête du chef Brochaigu Mantépine",
       "translationMetadata": {

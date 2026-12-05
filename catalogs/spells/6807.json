@@ -158,6 +158,30 @@
         }
       }
     },
+    "fiFI": {
+      "description": "Druidin seuraava hyökkäys tekee $s1 pistettä lisävahinkoa.",
+      "name": "Raatelu",
+      "rank": "Taso 1",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Augmente de $s1 points de dégâts la prochaine attaque du druide.",
       "name": "Mutiler",

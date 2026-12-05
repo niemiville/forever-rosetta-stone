@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Maalatut rengashousut",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Jambières en anneaux peints",
       "translationMetadata": {

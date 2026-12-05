@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Bael'dunin kaivanto",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Site de fouilles de Bael'Dun",
       "translationMetadata": {

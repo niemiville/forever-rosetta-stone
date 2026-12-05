@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Irronnut avohakkaajan terä",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Lame de déboiseur desserrée",
       "translationMetadata": {

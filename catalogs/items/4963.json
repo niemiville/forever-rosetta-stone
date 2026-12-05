@@ -78,6 +78,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Thunderhornin viitta",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Cape de Thunderhorn",
       "translationMetadata": {

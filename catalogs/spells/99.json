@@ -197,6 +197,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Vähentää lähitaistelun hyökkäysvoimaa $w1 pistettä.",
+      "description": "Druidi karjaisee ja vähentää lähellä olevien vihollisten lähitaistelun hyökkäysvoimaa $s1 pistettä. Kesto: $d.",
+      "name": "Lannistava karjaisu",
+      "rank": "Taso 1",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Réduit de $w1 la puissance d’attaque en mêlée.",
       "description": "Le druide rugit et réduit la puissance d'attaque en mêlée des ennemis proches de $s1. Dure $d.",

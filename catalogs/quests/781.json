@@ -263,6 +263,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Vie Harjasselän hyökkäyssuunnitelmat päällikkö Hawkwindille Narachen leiriin.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Après une analyse attentive de la carte, vous comprenez que vous avez découvert les plans du chef de guerre Dos-hirsute pour assiéger le camp Narache.\n\nLe chef Hawkwind pourrait certainement tirer profit de ces informations !",
       "dialogue": {

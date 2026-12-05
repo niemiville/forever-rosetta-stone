@@ -157,6 +157,30 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Kerryttää $/10;s1 raivopistettä sekunnissa. Panssari on heikentynyt.",
+      "description": "Kerryttää 20 raivopistettä ajassa $d$?p456328[][, mutta vähentää peruspanssaria 27 % karhumuodossa ja 16 % mahtikarhun muodossa]. Druidi on vaikutuksen ajan taistelussa.",
+      "name": "Raivostuminen",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Gain de $/10;s1 points de rage par seconde. Armure réduite.",
       "description": "Génère 20 $lpoint:points; de rage en $d$?p456328[][, mais réduit l’armure de base de 27 % pour la forme d’ours et de 16 % pour la forme d’ours redoutable]. Le druide est considéré comme engagé en combat pendant toute la durée.",

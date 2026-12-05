@@ -197,6 +197,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Aiheuttaa hyökkääjille $w1 pistettä luontovahinkoa.",
+      "description": "Liittolaisesta kasvaa piikkejä, jotka aiheuttavat häneen osuvalle hyökkääjälle $s1 pistettä luontovahinkoa. Kesto: $d.",
+      "name": "Piikit",
+      "rank": "Taso 1",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Inflige $w1 points de dégâts de Nature aux attaquants.",
       "description": "Des épines poussent sur le corps de la cible alliée. Elles infligent $s1 $lpoint:points; de dégâts de nature aux adversaires qui la touchent. Dure $d.",

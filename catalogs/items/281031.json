@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Mulgoren laajentamissuunnitelmat",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Plans d’expansion de Mulgore",
       "translationMetadata": {

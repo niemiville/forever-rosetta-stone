@@ -262,6 +262,32 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "54538b13f61c245b2fce": "Tulitko koko tämän matkan vain auttamaan vanhaa naista? Voi sentään, sinusta kannattaa pitää kiinni!",
+        "ca44ecbd88cb53d084d4": "Jokainen heimon jäsen on osa elämän tasapainoa. Elämme yhdessä ja teemme työtä yhdessä.$b$bVastuumme toisistamme on suuri. Pyydän nyt sinulta vaatimatonta palvelusta.$b$bÄitini lähti aamulla hakemaan vettä kaivolta Narachen kaakkoispuolelta. Siitä on jo kauan. Kävisitkö katsomassa, miten hän voi, sillä aikaa kun hoidan heimon asioita täällä?"
+      },
+      "summary": "Päällikkö Hawkwind pyytää etsimään äitinsä kaivon luota Narachen leirin kaakkoispuolelta.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.54538b13f61c245b2fce": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ca44ecbd88cb53d084d4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Tous les membres de la tribu prennent part à l'harmonie naturelle de la vie. Nous vivons et travaillons tous ensemble.\n\nNotre engagement les uns pour les autres implique une grande responsabilité envers autrui. Je voudrais vous demander une humble contribution.\n\nMa mère est partie ce matin pour tirer et rapporter de l'eau d'un puits qui est au sud-est de Narache. Le temps passe et elle n'est toujours pas rentrée. Peut-être pourriez-vous aller à sa rencontre ? Je suis, hélas, retenu ici par les affaires de la tribu.",
       "dialogue": {

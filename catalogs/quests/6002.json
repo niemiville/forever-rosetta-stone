@@ -382,6 +382,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Käytä Cenarionin kuupölyä kuupöllön kivellä Mulgoren ja Karujen maiden välissä, niin saat Lunaclaw’n esiin. Kohtaa Lunaclaw ja ansaitse sen ruumiin ja sydämen voima.\n\nPuhu sitten Turak Runetotemille Ukkosjyrkänteellä.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "À l’ouest de Taurajo, dans les Tarides, juste avant Mulgore, se trouve une pierre des séléniens. Les séléniens sont des créatures spéciales qui ne sont pas originaires de ce pays. Lunegriffe, le défenseur de la pierre, vous affrontera lorsque vous appliquerez la poussière lunaire cénarienne sur la pierre. Lunegriffe possède une force que vous devez vous approprier, comme tous les druides de la Griffe.\n\nVous avez gagné le droit d’utiliser cette poussière lunaire cénarienne, {name}... Maintenant montrez-moi que vous avez aussi gagné celui d'acquérir la force physique et spirituelle que tout druide digne de ce nom se doit de posséder !",
       "dialogue": {

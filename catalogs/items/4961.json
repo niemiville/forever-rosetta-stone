@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Unenvartijan sauva",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Bâton du gardien des rêves",
       "translationMetadata": {

@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Harjasselkien hyökkäyssuunnitelmat",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Plans d'attaque des Dos-hirsute",
       "translationMetadata": {

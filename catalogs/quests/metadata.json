@@ -7,6 +7,7 @@
       "enUS",
       "esES",
       "esMX",
+      "fiFI",
       "frFR",
       "hrHR",
       "itIT",
@@ -29,6 +30,9 @@
       },
       "daDK": {
         "nativeName": "Dansk"
+      },
+      "fiFI": {
+        "nativeName": "Suomi"
       },
       "hrHR": {
         "nativeName": "Hrvatski"

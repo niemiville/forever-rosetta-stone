@@ -320,6 +320,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "052bfcd86ab4be257913": "Narachen taurenit kiittävät sinua näistä tarvikkeista, $n. Metsästystaidoillasi saat vielä varmasti osaksesi kunnioitusta Ukkosjyrkänteellä.",
+        "423da588ee2072917527": "Taitava taurenmetsästäjä tietää, ettei saalis ole pelkkä voitonmerkki. Tasankojen eläimet auttavat meitä selviytymään. Teet varmasti vaikutuksen vanhimpiin, jos tuot heille arvokkaita vuoripuuman taljoja. Puumia väijyy etelän kukkuloilla.$b$bLapsemme tarvitsevat vaatteita, ja telttamme kaipaavat paikkausta.",
+        "98708b998a5d1a33d035": "Jos tuot heimolle taljoja, kerron anteliaisuudestasi isälleni, päällikkö Hawkwindille."
+      },
+      "summary": "Grull Hawkwind pyytää tuomaan Narachen leiriin 10 vuoripuuman taljaa.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.052bfcd86ab4be257913": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.423da588ee2072917527": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.98708b998a5d1a33d035": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Un tauren compétent dans l'art de la chasse sait que ses proies ne sont pas de simples trophées. Les animaux des plaines nous fournissent ce dont nous avons besoin pour survivre. Vous ferez grosse impression sur les plus âgés si vous réussissez à revenir avec quelques-unes de ces précieuses Peaux de puma des montagnes. Vous pourrez trouver ces bêtes dans les collines plus au sud.\n\nNos enfants ont besoin de vêtements et nos tentes d'être raccommodées.",
       "dialogue": {

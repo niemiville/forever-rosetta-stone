@@ -117,6 +117,24 @@
         }
       }
     },
+    "fiFI": {
+      "description": "Siirtää loitsijan Kuunlehtoon.",
+      "name": "Siirtyminen: Kuunlehto",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Téléporte le lanceur de sorts à Reflet-de-Lune.",
       "name": "Téléportation : Reflet-de-Lune",

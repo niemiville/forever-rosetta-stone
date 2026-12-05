@@ -197,6 +197,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Palauttaa $s1 terveyspistettä $t1 s välein.",
+      "description": "Palauttaa kohteelle yhteensä $o1 terveyspistettä. Kesto: $d.",
+      "name": "Virkistys",
+      "rank": "Taso 2",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Soigne $s1 points de vie toutes les $t1 secondes.",
       "description": "Rend $o1 points de vie à la cible en $d.",

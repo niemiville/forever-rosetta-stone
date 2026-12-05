@@ -197,6 +197,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Immuuni polymorfialle. Lisää hyökkäysvoimaa $1178s4 pistettä, varusteista saatavaa panssaria $1178s1 % ja terveyttä $1178s2 pistettä.",
+      "description": "Muutut karhuksi, mikä lisää hyökkäysvoimaa $1178s4 pistettä, varusteista saatavaa panssaria $1178s1 % ja terveyttä $1178s3 pistettä. Muoto suojaa myös polymorfialta ja antaa käyttää karhun kykyjä.\r\n\r\nMuodonvaihto poistaa polymorfian ja liikkumista haittaavat vaikutukset.",
+      "name": "Karhumuoto",
+      "rank": "Muodonmuutos",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Insensible aux effets de métamorphose. Augmente la puissance d’attaque de $1178s4, la valeur d’armure apportée par les objets de $1178s1 % et les points de vie de $1178s2.",
       "description": "Vous adoptez votre forme d’ours, qui augmente votre puissance d’attaque de $1178s4, le score d’armure de vos objets de $1178s1 % et les points de vie de $1178s3. Cet effet vous protège des effets de métamorphose et vous permet d’utiliser les techniques de l’ours.\r\n\r\nLa transformation vous libère des métamorphoses et des effets qui affectent le déplacement.",

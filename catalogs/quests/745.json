@@ -332,6 +332,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "32330916001201c14501": "$N, monet levottomuudet haavoittavat tätä maata. Toivon, ettet joutuisi näkemään yhtä monta kuin minä. Yhteen niistä pyydän kuitenkin sinua perehtymään. Näet, miten pienikin uhka voi kohdella maata julmasti, jos siihen ei puututa.$B$BKalvasharjan gnollit ovat asettuneet Verisorkan kylän eteläpuolelle ja luolaan lännessä. He eivät välitä sovintoyrityksistämme ja surmaavat Mulgoren villieläimiä hillittömästi.$B$BSanat eivät enää riitä.",
+        "8dd6717e62c779b33474": "Jos Kalvasharjat olisivat kunnioittaneet maata ja sen asukkaita, tätä kiistaa ei olisi koskaan syntynyt.",
+        "fe84cdb1419e2f8e5ca0": "$N, hyvä että otit tehtäväni vakavasti. Maata ja sen olentoja on kunnioitettava. Elämä ja kuolema muodostavat kierron, jota ilman emme voi elää. Toinen ei voi olla olemassa ilman toista. Mieti sitä kaikessa rauhassa ja muista se aina."
+      },
+      "summary": "Surmaa 10 Kalvasharjan nahanparkitsijaa, 8 Kalvasharjan nylkijää ja 5 Kalvasharjan salametsästäjää. Palaa sitten Baine Bloodhoofin luo Verisorkan kylään.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.32330916001201c14501": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.8dd6717e62c779b33474": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.fe84cdb1419e2f8e5ca0": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "{name}, il y a beaucoup de conflits qui ont dévasté cette terre. J'espère seulement que vous n'aurez pas à être le témoin du même nombre de batailles que je le fus, moi-même. Il y a pourtant une chose que je voudrais que vous fassiez ; cela vous montrera comment une menace, même minime, peut blesser ce pays, si elle n'est pas endiguée à temps.\n\nDes crins-pâles gnolls ont colonisé le sud de Sabot-de-Sang et une grotte à l'ouest. Ils ne répondent pas à nos tentatives de communication et massacrent les animaux sauvages de Mulgore.\n\nAvec cette engeance, la diplomatie n'est, hélas, plus une solution satisfaisante.",
       "dialogue": {

@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Viittakallio",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Roc de Mantle",
       "translationMetadata": {

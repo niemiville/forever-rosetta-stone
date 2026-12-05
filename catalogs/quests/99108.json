@@ -310,6 +310,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Voita Tang Stonehoofin pyynnöstä kolme muuta pelaajaa kaksintaistelussa tai kukista kolme aloittelevaa soturia.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Salutations, jeune {class}. Bien que vous ne soyez pas un guerrier et que je ne puisse pas vous pousser sur cette voie, je pense que j’ai beaucoup à vous apprendre.\r\n\r\nDevant vous se trouve l’arène. À l’intérieur, votre arme de prédilection n’a pas d’importance, et même les liens du sang ne peuvent vous sauver. Le combat direct efface toutes les inégalités ; pour survivre, il faut savoir se défendre.\r\n\r\nÊtes-vous prêt à entrer dans notre cercle et à apprendre nos coutumes par vous-mêmes ? Si oui, vous pouvez affronter qui vous souhaitez parmi ces novices, ou bien trouver d’autres volontaires. Le choix vous revient.",
       "dialogue": {

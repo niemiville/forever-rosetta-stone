@@ -55,6 +55,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Tavoitteet",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Objectifs",
       "translationMetadata": {

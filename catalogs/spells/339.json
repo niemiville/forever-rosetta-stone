@@ -197,6 +197,36 @@
         }
       }
     },
+    "fiFI": {
+      "auraDescription": "Sidottu paikalleen. Aiheuttaa $w2 pistettä luontovahinkoa $t2 s välein.",
+      "description": "Sitoo kohteen paikalleen ja aiheuttaa $o2 pistettä luontovahinkoa. Kesto: $d. Vahingon saaminen voi katkaista vaikutuksen. Voit pitää samanaikaisesti sidottuna $?s17245[enintään ${$17245m1+1} $lkohteen:kohdetta;][vain 1 kohteen].",
+      "name": "Kietovat juuret",
+      "rank": "Taso 1",
+      "translationMetadata": {
+        "fields": {
+          "auraDescription": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "rank": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "auraDescription": "Immobilisation. Inflige $w2 $lpoint:points; de dégâts de nature toutes les $t2 s.",
       "description": "Immobilise la cible sur place et lui inflige $o2 $lpoint:points; de dégâts de nature en $d. Si la cible subit des dégâts, l’effet peut être interrompu. Vous pouvez immobiliser $?s17245[jusqu’à ${$17245m1+1} $lcible:cibles;][une seule cible] à la fois.",

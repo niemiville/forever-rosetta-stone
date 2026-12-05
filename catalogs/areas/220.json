@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Punapilven ylätasanko",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Mesa de Nuage rouge",
       "translationMetadata": {

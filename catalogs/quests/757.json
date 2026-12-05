@@ -321,6 +321,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "54fa0bf254d8fbf9197e": "Olet läpäissyt Maaäidin riittien ensimmäisen koitoksen. Heimo on sinusta ylpeä.",
+        "b6d2c6dec00ec1bc72ce": "Oletko suorittanut Voiman riitin, $n? Tarvitsen todisteen urheudestasi heimomme vihollisia, Harjasselkiä, vastaan.",
+        "d1ba899052d266c63095": "Maaäidin riitit ovat askelia, jotka nuoren taurenin on otettava ansaitakseen Ukkosjyrkänteen kunnioituksen.$b$bEnsimmäisenä on suoritettava Voiman riitti. Siinä osoitat rohkeutesi surmaamalla heimon vihollisia.$b$bIdässä Okaterän rotkon Harjasselät tunkeutuvat heimon maille. He väijyttävät metsästysseurueitamme ja varastavat kylästä pimeän turvin.$b$bNäytä urheutesi. Surmaa nuo lurjukset ja palaa päällikön luo Narachen leiriin heidän vyönsä mukanasi, todisteena teoistasi."
+      },
+      "summary": "Surmaa Harjasselän joukkoja Okaterän rotkossa ja vie 12 Harjasselän vyötä päällikkö Hawkwindille Narachen leiriin.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.54fa0bf254d8fbf9197e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.b6d2c6dec00ec1bc72ce": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d1ba899052d266c63095": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Les rites de la Terre-mère sont un passage obligé pour tout jeune tauren qui se respecte, à Thunder Bluff.\n\nLa première épreuve est le rite de Force. Vous devrez y démontrer votre bravoure en tuant des ennemis de la tribu.\n\nLes Dos-hirsute du ravin de Roncelame à l'est, empiètent sur nos terres tribales. Ils nous tendent des embuscades lors de nos parties de chasse et volent dans les villages, à la nuit tombée.\n\nProuvez votre valeur en massacrant ces vauriens et retournez voir le Chef, à Camp Narache, avec leurs ceintures pour prouver que vous les avez tués.",
       "dialogue": {

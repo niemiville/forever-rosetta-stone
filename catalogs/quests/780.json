@@ -325,6 +325,18 @@
         }
       }
     },
+    "fiFI": {
+      "summary": "Grull Hawkwind pyytää sinua surmaamaan taistelukarjuja ja tuomaan Narachen leiriin 8 niiden kärsää ja 8 kylkipalaa.",
+      "translationMetadata": {
+        "fields": {
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Les sangliers de guerre apprivoisés du ravin de Roncelame se répandent sur nos terrains de chasse. Ils sont entraînés au combat et rendus agressifs par les hurans Dos-hirsute contre lesquels nous sommes en guerre.\n\nPartez ; massacrez ces infâmes créatures et revenez avec leurs groins et leurs flancs, que nous puissions en faire un bon ragoût pour les jeunes.",
       "dialogue": {

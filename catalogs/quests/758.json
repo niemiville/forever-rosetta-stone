@@ -348,6 +348,38 @@
         }
       }
     },
+    "fiFI": {
+      "dialogue": {
+        "3bfd5a60aff0e133dcb8": "Toteemi on valmis, $N. Jälleen on sinun tehtäväsi suorittaa puhdistusriitti.$B$BMene Ukkossarven kaivolle kylän pohjoispuolelle ja käytä riitissä Ukkossarven puhdistustoteemia. Palaa sitten luokseni.$B$BJohdattakoot henget sinua.",
+        "8624f193db7f7e2a7221": "Ukkossarven kaivo on yhä saastunut, $N. Pyydän, suorita riitti!",
+        "e7821c9c7b7578d54c76": "Ukkossarven klaanin esi-isät puhuivat minulle unessa ja kiittivät teoistasi kaivollaan.$B$BKiitollisuutensa osoitukseksi he haluavat antaa sinulle tämän…"
+      },
+      "summary": "Käytä Ukkossarven puhdistustoteemia Ukkossarven kaivolla ja palaa sitten Mullin luo.",
+      "translationMetadata": {
+        "fields": {
+          "dialogue.3bfd5a60aff0e133dcb8": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.8624f193db7f7e2a7221": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.e7821c9c7b7578d54c76": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "description": "Le totem est prêt, {name}. Il vous faut encore pratiquer le rituel de purification.\n\nAllez au puits Corne-tonnerre, au nord du village et utilisez le totem de purification de Corne-tonnerre pour le rituel. Revenez me voir quand cela sera fait.\n\nQue les esprits soient avec vous.",
       "dialogue": {

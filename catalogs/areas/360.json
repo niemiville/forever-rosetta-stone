@@ -76,6 +76,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Venture Co:n kaivos",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Mine de la KapitalRisk",
       "translationMetadata": {
