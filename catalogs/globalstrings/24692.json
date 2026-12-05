@@ -55,6 +55,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Kartta ja tehtäväpäiväkirja",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Carte & journal des quêtes",
       "translationMetadata": {

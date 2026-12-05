@@ -36,6 +36,11 @@
       "scope": "forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "8244ff32450d250a957e5fa3e588ec8b04a40dad448045318b2616360e9cd533",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -325,9 +330,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "b1d54cc857d69d674ea8": "Aavistan, että sinulla on piileviä lahjoja vaivihkaisissa taidoissa, $c. Pue tämä naamio, soluttaudu läheiseen Venture Co:n kaivokseen ja varasta heidän tarvikkeitaan. Valeasu ei ehkä näytä kummoiselta, mutta taitava roisto pääsee vartijan kuin vartijan ohi pelkällä hurmaavalla hymyllä ja viekkaalla harhautuksella. Uskon, että sinussakin on siihen ainesta.",
+        "description": "Aavistan, että sinulla on piileviä lahjoja vaivihkaisissa taidoissa, {class}. Pue tämä naamio, soluttaudu läheiseen Venture Co:n kaivokseen ja varasta heidän tarvikkeitaan. Valeasu ei ehkä näytä kummoiselta, mutta taitava roisto pääsee vartijan kuin vartijan ohi pelkällä hurmaavalla hymyllä ja viekkaalla harhautuksella. Uskon, että sinussakin on siihen ainesta."
+      },
       "summary": "Hiivi Venture-yhtiön kaivokseen Ukkosjyrkänteen kaakkoispuolelle ja kerää räjäytystarvikkeiden kärryistä 5 seaforium-räjähdyspanosta. Vie ne Boarton Shadetotemille Ukkosjyrkänteelle.",
       "translationMetadata": {
         "fields": {
+          "dialogue.b1d54cc857d69d674ea8": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

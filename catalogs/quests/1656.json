@@ -15,6 +15,11 @@
       "stage": "complete",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "e395816e0213337fc3567769328cef7d6a926d7b5c755dbc833cca08164b0f1a",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "e74d789fe06b9568028b": {
       "lineId": "q:1656:accept",
       "npcId": 6775,
@@ -311,9 +316,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "description": "{name}, ole kiltti ja auta minua! Tehtäväni täällä Punapilven ylätasangolla ovat vielä kesken, sillä suoritan Voiman riittiä. Isäni pyysi minua viemään nämä turkikset Verisorkan kylän majataloon.\n\nOlen aivan liian väsynyt sekä suorittamaan riittini että hoitamaan isäni asian. Voisitko viedä turkikset puolestani?\n\nMajatalo on viihtyisä, ja siellä on hyvä levähtää pitkällä matkalla. Olen varma, että olet samaa mieltä, kunhan näet sen.",
+        "e74d789fe06b9568028b": "$N, ole kiltti ja auta minua! Tehtäväni täällä Punapilven ylätasangolla ovat vielä kesken, sillä suoritan Voiman riittiä. Isäni pyysi minua viemään nämä turkikset Verisorkan kylän majataloon.$B$BOlen aivan liian väsynyt sekä suorittamaan riittini että hoitamaan isäni asian. Voisitko viedä turkikset puolestani?$B$BMajatalo on viihtyisä, ja siellä on hyvä levähtää pitkällä matkalla. Olen varma, että olet samaa mieltä, kunhan näet sen."
+      },
       "summary": "Vie turkisnyytti majatalonpitäjä Kauthille Verisorkan kylään.",
       "translationMetadata": {
         "fields": {
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.e74d789fe06b9568028b": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

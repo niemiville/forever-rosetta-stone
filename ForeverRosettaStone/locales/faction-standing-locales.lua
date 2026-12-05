@@ -10,6 +10,7 @@ local labels = {
     deDE = {"Hasserfüllt", "Feindselig", "Unfreundlich", "Neutral", "Freundlich", "Wohlwollend", "Respektvoll", "Ehrfürchtig"},
     esES = {"Odiado", "Hostil", "Antipático", "Neutral", "Amistoso", "Honorable", "Venerado", "Exaltado"},
     esMX = {"Odiado", "Hostil", "Antipático", "Neutral", "Amistoso", "Honorable", "Venerado", "Exaltado"},
+    fiFI = {"Vihattu", "Vihamielinen", "Epäystävällinen", "Neutraali", "Ystävällinen", "Kunnioitettu", "Arvostettu", "Ylistetty"},
     frFR = {"Haï", "Hostile", "Inamical", "Neutre", "Amical", "Honoré", "Révéré", "Exalté"},
     hrHR = {"Omražen", "Neprijateljski", "Nesklon", "Neutralan", "Prijateljski", "Poštovan", "Uvažavan", "Uzvišen"},
     itIT = {"Odiato", "Ostile", "Sfavorevole", "Neutrale", "Amichevole", "Onorato", "Riverito", "Osannato"},

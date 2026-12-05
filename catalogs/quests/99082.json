@@ -16,6 +16,11 @@
       "scope": "forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "ad54070488e1a53e2597d04bf9585cc36c5554cb4e34adf5bfbb1cce7046604e",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -267,9 +272,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "954764c18edeed2b5373": "Olet puolustanut kansaasi urheasti ja ansaitset siitä tunnustuksen. Matkaa luoteeseen Ukkosjyrkänteelle, mahtavaan kaupunkiimme, jonka varjo suo meille viilennystä lämpiminä kuukausina. Pyydä päästä isäni puheille.\n\nHän johti hyökkäystä yhdessä nuoren sotapäällikkö Thrallin kanssa, kun valtasimme nämä tasangot takaisin ja ajoimme kentaurit pois lopullisesti. Nyt ylipäällikkönä hän palkitsee sinut anteliaasti, sillä tekosi osoittaa, että hänen urheuttaan kunnioitetaan yhä.\n\nYlipäällikön luo pääset hissillä. Hän pitää majaansa keskimmäisellä nousemalla.",
+        "description": "Olet puolustanut kansaasi urheasti ja ansaitset siitä tunnustuksen. Matkaa luoteeseen Ukkosjyrkänteelle, mahtavaan kaupunkiimme, jonka varjo suo meille viilennystä lämpiminä kuukausina. Pyydä päästä isäni puheille.\n\nHän johti hyökkäystä yhdessä nuoren sotapäällikkö Thrallin kanssa, kun valtasimme nämä tasangot takaisin ja ajoimme kentaurit pois lopullisesti. Nyt ylipäällikkönä hän palkitsee sinut anteliaasti, sillä tekosi osoittaa, että hänen urheuttaan kunnioitetaan yhä.\n\nYlipäällikön luo pääset hissillä. Hän pitää majaansa keskimmäisellä nousemalla."
+      },
       "summary": "Pyydä päästä ylipäällikkö Cairne Bloodhoofin puheille Ukkosjyrkänteellä.",
       "translationMetadata": {
         "fields": {
+          "dialogue.954764c18edeed2b5373": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

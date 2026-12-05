@@ -55,6 +55,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Tehtäväpäiväkirja",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Journal des quêtes",
       "translationMetadata": {

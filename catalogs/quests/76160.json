@@ -36,6 +36,11 @@
       "scope": "forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "cae0f42e2c6b1f0a7cbd095474ca219a01a2e197225c3e0118095d98c380ed79",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -327,9 +332,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "038ee368b89d3b8f6204": "Ehkä oletkin taitavampi myrkkyjen kuin valeasujen kanssa. Pohjoisen harpyijat pesivät puussa, jonka pihka on väkevästi myrkyllistä. Kerää pesien ympärille pudonneita käpyjä ja murskaa ne voiteeksi. Kun sivelet voidetta terään, se korventaa vastustajasi haavat syvälle lihaan ja muuttaa veren suolaksi.",
+        "description": "Ehkä oletkin taitavampi myrkkyjen kuin valeasujen kanssa. Pohjoisen harpyijat pesivät puussa, jonka pihka on väkevästi myrkyllistä. Kerää pesien ympärille pudonneita käpyjä ja murskaa ne voiteeksi. Kun sivelet voidetta terään, se korventaa vastustajasi haavat syvälle lihaan ja muuttaa veren suolaksi."
+      },
       "summary": "Kerää 8 Tuulivihan käpyä Ukkosjyrkänteen pohjoispuolelta ja jauha ne huhmareella ja survinmännällä. Vie seos Boarton Shadetotemille Ukkosjyrkänteelle.",
       "translationMetadata": {
         "fields": {
+          "dialogue.038ee368b89d3b8f6204": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

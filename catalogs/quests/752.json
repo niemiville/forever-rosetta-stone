@@ -14,6 +14,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "3d9d82361d1509b54764dd62a25c5f99915901f12a2307da881595ce92eba22b",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -265,9 +270,11 @@
     "fiFI": {
       "dialogue": {
         "54538b13f61c245b2fce": "Tulitko koko tämän matkan vain auttamaan vanhaa naista? Voi sentään, sinusta kannattaa pitää kiinni!",
-        "ca44ecbd88cb53d084d4": "Jokainen heimon jäsen on osa elämän tasapainoa. Elämme yhdessä ja teemme työtä yhdessä.$b$bVastuumme toisistamme on suuri. Pyydän nyt sinulta vaatimatonta palvelusta.$b$bÄitini lähti aamulla hakemaan vettä kaivolta Narachen kaakkoispuolelta. Siitä on jo kauan. Kävisitkö katsomassa, miten hän voi, sillä aikaa kun hoidan heimon asioita täällä?"
+        "ca44ecbd88cb53d084d4": "Jokainen heimon jäsen on osa elämän tasapainoa. Elämme yhdessä ja teemme työtä yhdessä.$b$bVastuumme toisistamme on suuri. Pyydän nyt sinulta vaatimatonta palvelusta.$b$bÄitini lähti aamulla hakemaan vettä kaivolta Narachen kaakkoispuolelta. Siitä on jo kauan. Kävisitkö katsomassa, miten hän voi, sillä aikaa kun hoidan heimon asioita täällä?",
+        "description": "Jokainen heimon jäsen on osa elämän tasapainoa. Elämme yhdessä ja teemme työtä yhdessä.\n\nVastuumme toisistamme on suuri. Pyydän nyt sinulta vaatimatonta palvelusta.\n\nÄitini lähti aamulla hakemaan vettä kaivolta Narachen kaakkoispuolelta. Siitä on jo kauan. Kävisitkö katsomassa, miten hän voi, sillä aikaa kun hoidan heimon asioita täällä?"
       },
       "summary": "Päällikkö Hawkwind pyytää etsimään äitinsä kaivon luota Narachen leirin kaakkoispuolelta.",
+      "title": "Vaatimaton tehtävä",
       "translationMetadata": {
         "fields": {
           "dialogue.54538b13f61c245b2fce": {
@@ -280,7 +287,18 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"
           },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "canonicalEnglishSha256": "b416ed490b89e2d578797d86147de911f7c4a4fad1abb64f1c0eda9903fcfc22",
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

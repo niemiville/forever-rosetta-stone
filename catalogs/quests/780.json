@@ -24,6 +24,11 @@
       "stage": "complete",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "e59ef4600631b25bcc7445ef51a231db2c26447013ea89bfe4fc0dd27110299c",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "ee3de2429205f94e24b0": {
       "lineId": "q:780:accept",
       "npcId": 2980,
@@ -326,9 +331,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "description": "Taistelukarjut tunkeutuvat idästä Okaterän rotkosta heimomme metsästysmaille. Harjasselkien villisikaväki, jonka kanssa olemme sodassa, on kouluttanut niistä häijyjä.\n\nMene surmaamaan nuo viheliäiset otukset ja tuo palatessasi niiden kärsiä ja kylkiä, jotta voimme keittää muhennosta pienokaisillemme.",
+        "ee3de2429205f94e24b0": "Taistelukarjut tunkeutuvat idästä Okaterän rotkosta heimomme metsästysmaille. Harjasselkien villisikaväki, jonka kanssa olemme sodassa, on kouluttanut niistä häijyjä.$b$bMene surmaamaan nuo viheliäiset otukset ja tuo palatessasi niiden kärsiä ja kylkiä, jotta voimme keittää muhennosta pienokaisillemme."
+      },
       "summary": "Grull Hawkwind pyytää sinua surmaamaan taistelukarjuja ja tuomaan Narachen leiriin 8 niiden kärsää ja 8 kylkipalaa.",
       "translationMetadata": {
         "fields": {
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ee3de2429205f94e24b0": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

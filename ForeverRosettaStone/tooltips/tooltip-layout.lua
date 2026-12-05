@@ -58,6 +58,7 @@ function Addon:GetLocalizedLanguageName()
 end
 
 function Addon:GetTranslationLanguageLabel()
+    if self:GetTargetLocale() == "fiFI" then return "Käännöskieli: suomi" end
     return (translationLabels[GetLocale()] or translationLabels.enUS) .. " " .. self:GetLocalizedLanguageName()
 end
 
@@ -76,6 +77,7 @@ local openPanelLabels = {
 }
 
 function Addon:GetOpenPanelLabel()
+    if self:GetTargetLocale() == "fiFI" then return "Avaa Forever Rosetta Stone: suomi" end
     return string.format(openPanelLabels[GetLocale()] or openPanelLabels.enUS, self:GetLocalizedLanguageName())
 end
 

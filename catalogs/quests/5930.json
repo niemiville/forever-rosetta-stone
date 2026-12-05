@@ -13,6 +13,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "81c98962f9813f3da705bb597a886eb3de55a75de23b219c6a7d4bb747b64a79",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -337,9 +342,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "c12351494751eb2cc4c1": "Kuunlehdon luoteisosassa asuu viisas ja jalo olento, jota kutsumme Suureksi karhunhengeksi. Se on opettanut ja opastanut jokaista druidia, kun tämä on ensi kertaa oppinut ymmärtämään karhun todellista luontoa. Jokainen druidi hakee aikanaan oppia hengeltä, ja nyt on sinun vuorosi.$B$BMene Suuren karhunhengen luo ja ota vastaan sen opit. Kun se on tyytyväinen sinuun, palaa luokseni tänne Yönsuojaan. Sitten näemme, oletko todella sisäistänyt sen opetukset.",
+        "description": "Kuunlehdon luoteisosassa asuu viisas ja jalo olento, jota kutsumme Suureksi karhunhengeksi. Se on opettanut ja opastanut jokaista druidia, kun tämä on ensi kertaa oppinut ymmärtämään karhun todellista luontoa. Jokainen druidi hakee aikanaan oppia hengeltä, ja nyt on sinun vuorosi.\n\nMene Suuren karhunhengen luo ja ota vastaan sen opit. Kun se on tyytyväinen sinuun, palaa luokseni tänne Yönsuojaan. Sitten näemme, oletko todella sisäistänyt sen opetukset."
+      },
       "summary": "Etsi suuri karhunhenki Kuunlehdon luoteisosasta ja kuuntele, mitä se kertoo karhun luonnosta. Palaa sitten Dendrite Starblazen luo Kuunlehdon Yösuojaan.",
       "translationMetadata": {
         "fields": {
+          "dialogue.c12351494751eb2cc4c1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

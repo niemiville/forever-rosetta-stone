@@ -33,6 +33,11 @@
       "scope": "classic-era-and-forever",
       "stage": "progress",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "2072af8da99e2c01c936496efa8e112bf146ca8f9efcc2044c32d39e7e544235",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -324,7 +329,8 @@
       "dialogue": {
         "052bfcd86ab4be257913": "Narachen taurenit kiittävät sinua näistä tarvikkeista, $n. Metsästystaidoillasi saat vielä varmasti osaksesi kunnioitusta Ukkosjyrkänteellä.",
         "423da588ee2072917527": "Taitava taurenmetsästäjä tietää, ettei saalis ole pelkkä voitonmerkki. Tasankojen eläimet auttavat meitä selviytymään. Teet varmasti vaikutuksen vanhimpiin, jos tuot heille arvokkaita vuoripuuman taljoja. Puumia väijyy etelän kukkuloilla.$b$bLapsemme tarvitsevat vaatteita, ja telttamme kaipaavat paikkausta.",
-        "98708b998a5d1a33d035": "Jos tuot heimolle taljoja, kerron anteliaisuudestasi isälleni, päällikkö Hawkwindille."
+        "98708b998a5d1a33d035": "Jos tuot heimolle taljoja, kerron anteliaisuudestasi isälleni, päällikkö Hawkwindille.",
+        "description": "Taitava taurenmetsästäjä tietää, ettei saalis ole pelkkä voitonmerkki. Tasankojen eläimet auttavat meitä selviytymään. Teet varmasti vaikutuksen vanhimpiin, jos tuot heille arvokkaita vuoripuuman taljoja. Puumia väijyy etelän kukkuloilla.\n\nLapsemme tarvitsevat vaatteita, ja telttamme kaipaavat paikkausta."
       },
       "summary": "Grull Hawkwind pyytää tuomaan Narachen leiriin 10 vuoripuuman taljaa.",
       "translationMetadata": {
@@ -340,6 +346,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.98708b998a5d1a33d035": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

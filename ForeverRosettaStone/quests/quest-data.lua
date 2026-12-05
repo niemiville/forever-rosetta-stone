@@ -2,9 +2,15 @@ local _, Addon = ...
 
 function Addon:GetQuest(questID)
     local started = self:BeginBenchmarkSample()
-    local quest = ForeverRosettaStoneDB:GetQuest(questID, self:GetTargetLocale())
+    local database = ForeverRosettaStoneDB
+    local quest = database:GetQuest(questID, self:GetTargetLocale())
     self:EndBenchmarkSample("quest.lookup", questID, started, quest ~= nil)
-    return quest and quest.title and quest or nil
+    if not quest or quest.title then return quest end
+    local native = database:GetQuest(questID, GetLocale()) or database:GetQuest(questID, "enUS")
+    if not native or not native.title then return end
+    local visible = { title = native.title }
+    for key, value in pairs(quest) do visible[key] = value end
+    return visible
 end
 
 local function MatchesLocationHeader(title, nativeName, kind, id)
@@ -143,6 +149,7 @@ local playerLabels = {
         "Žmogus|Orkė|Nykštukė|Nakties elfė|Nemirėlė|Taurenė|Gnomė|Trolė",
     },
     plPL = { "Wojownik|Paladyn|Łowca|Łotrzyk|Kapłan|Szaman|Mag|Czarnoksiężnik|Druid", "Człowiek|Ork|Krasnolud|Nocny elf|Nieumarły|Tauren|Gnom|Troll", "Wojowniczka|Paladynka|Łowczyni|Łotrzyca|Kapłanka|Szamanka|Magini|Czarnoksiężniczka|Druidka", "Człowiek|Orczyca|Krasnoludka|Nocna elfka|Nieumarła|Taurenka|Gnomka|Trollka" },
+    fiFI = { "soturi|paladiini|metsästäjä|roisto|pappi|šamaani|maagi|velho|druidi", "ihminen|örkki|kääpiö|yöhaltia|epäkuollut|tauren|maahinen|peikko" },
     svSE = { "Krigare|Paladin|Jägare|Skurk|Präst|Schaman|Magiker|Svartkonstnär|Druid", "Människa|Orc|Dvärg|Nattalv|Odöd|Tauren|Gnom|Troll" },
     trTR = { "Savaşçı|Paladin|Avcı|Haydut|Rahip|Şaman|Büyücü|Falcı|Druid", "İnsan|Ork|Cüce|Gece Elfi|Ölümsüz|Tauren|Cücecik|Trol" },
     ukUA = { "Воїн|Паладин|Мисливець|Розбійник|Жрець|Шаман|Маг|Чорнокнижник|Друїд", "Людина|Орк|Дворф|Нічний ельф|Нежить|Таурен|Гном|Троль", "Воїтелька|Паладин|Мисливиця|Розбійниця|Жриця|Шаманка|Магиня|Чорнокнижниця|Друїдка", "Людина|Оркиня|Дворфійка|Нічна ельфійка|Нежить|Тауренка|Гномка|Тролиха" },
@@ -335,6 +342,7 @@ local questLabels = {
     csCZ = { description = "Popis", rewards = "Odměny", complete = "Dokončeno", receive = "Obdržíš:" },
     plPL = { description = "Opis", rewards = "Nagrody", complete = "Ukończono", receive = "Otrzymasz:" },
     trTR = { description = "Açıklama", rewards = "Ödüller", complete = "Tamamlandı", receive = "Alacağın ödüller:" },
+    fiFI = { description = "Kuvaus", rewards = "Palkinnot", complete = "Suoritettu", receive = "Saat:" },
     svSE = { description = "Beskrivning", rewards = "Belöningar", complete = "Slutfört", receive = "Du får:" },
     roRO = { description = "Descriere", rewards = "Recompense", complete = "Finalizată", receive = "Vei primi:" },
     thTH = { description = "รายละเอียด", rewards = "รางวัล", complete = "สำเร็จ", receive = "คุณจะได้รับ:" },

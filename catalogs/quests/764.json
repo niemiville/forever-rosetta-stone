@@ -33,6 +33,11 @@
       "stage": "complete",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "c2b0e1d3c5ace446e8b9d3cd28dcb7a3c49926e472385a549fe146c2cc8b78db",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "ea72361d1412e68092d0": {
       "lineId": "q:764:progress",
       "npcId": 2988,
@@ -329,9 +334,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "2b5a5677238320003651": "Tämä selittää, miksi Mulgoressa näkyy yhä enemmän Venture-yhtiön väkeä ja laitteita. Ne hiidet... Yhtiö laajenee omaan tahtiinsa nähden aivan liian nopeasti. Niinhän sitä sanotaan, että kun hiidelle näyttää jotakin, taustalta kuuluu jo vaa'an kilinä.$b$bAhneita pikku otuksia. Heidän liiketoimiensa kannalta on ikävää, että me taurenit emme voi sallia heidän toimintaansa maillamme. Mene heidän kaivokselleen ryöstetystä karavaanista koilliseen ja tee heille kantamme selväksi.",
+        "description": "Tämä selittää, miksi Mulgoressa näkyy yhä enemmän Venture-yhtiön väkeä ja laitteita. Ne hiidet... Yhtiö laajenee omaan tahtiinsa nähden aivan liian nopeasti. Niinhän sitä sanotaan, että kun hiidelle näyttää jotakin, taustalta kuuluu jo vaa'an kilinä.\n\nAhneita pikku otuksia. Heidän liiketoimiensa kannalta on ikävää, että me taurenit emme voi sallia heidän toimintaansa maillamme. Mene heidän kaivokselleen ryöstetystä karavaanista koilliseen ja tee heille kantamme selväksi."
+      },
       "summary": "Surmaa 14 Venture-yhtiön työntekijää ja 6 Venture-yhtiön työnjohtajaa Morin Cloudstalkerille Verisorkan kylään.",
       "translationMetadata": {
         "fields": {
+          "dialogue.2b5a5677238320003651": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

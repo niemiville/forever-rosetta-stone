@@ -9,6 +9,11 @@
       "stage": "complete",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "f2c66805fc506c3d699539720079c53d663384a5a4f51745b39fca68ec7b3a46",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "fe11873e598750636915": {
       "contributionId": 8354,
       "lineId": "q:99108:accept",
@@ -311,9 +316,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "description": "Tervehdys, nuori {class}. Soturin tietä en voi sinulle opettaa, mutta opetuksestani voi silti olla sinulle hyötyä.\n\nEdessäsi on areena. Siellä ei kysytä, ketä kutsut äidiksesi tai käytätkö miekkaa vai jousta. Kaikki ovat samanarvoisia, ja jokainen oppii teroittamaan sarvensa käymällä vastustajaa vastaan kasvotusten.\n\nAstuisitko areenallemme ja tutustuisit tapoihimme omin päin? Voit otella ketä tahansa näistä aloittelijoista tai ketä tahansa muuta halukasta vastaan. Saat valita vapaasti.",
+        "fe11873e598750636915": "Tervehdys, nuori $c. Soturin tietä en voi sinulle opettaa, mutta opetuksestani voi silti olla sinulle hyötyä.\n\nEdessäsi on areena. Siellä ei kysytä, ketä kutsut äidiksesi tai käytätkö miekkaa vai jousta. Kaikki ovat samanarvoisia, ja jokainen oppii teroittamaan sarvensa käymällä vastustajaa vastaan kasvotusten.\n\nAstuisitko areenallemme ja tutustuisit tapoihimme omin päin? Voit otella ketä tahansa näistä aloittelijoista tai ketä tahansa muuta halukasta vastaan. Saat valita vapaasti."
+      },
       "summary": "Voita Tang Stonehoofin pyynnöstä kolme muuta pelaajaa kaksintaistelussa tai kukista kolme aloittelevaa soturia.",
       "translationMetadata": {
         "fields": {
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.fe11873e598750636915": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

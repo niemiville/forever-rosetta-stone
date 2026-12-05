@@ -9,6 +9,11 @@
       "stage": "complete",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "68198e491ff59868d52060c41ef1b7d6673a7e235c110beddf0c4c367bd460a7",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "fc644c42822c5f88abab": {
       "contributionId": 3001,
       "lineId": "q:98435:accept",
@@ -267,9 +272,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "description": "Ukkosjyrkänteen vanhimpien on saatava kuulla, mitä olemme täällä saaneet aikaan sinun avullasi.\n\nVie tämä Ukkosjyrkänteelle arkkidruidi Hamuul Runetotemille. Löydät hänet Vanhimpain nousemalta kaupungin itäpuolelta. Nouse hissillä kaupungin keskustaan ja kulje sitten siltoja pitkin perille.",
+        "fc644c42822c5f88abab": "Ukkosjyrkänteen vanhimpien on saatava kuulla, mitä olemme täällä saaneet aikaan sinun avullasi.\n\nVie tämä Ukkosjyrkänteelle arkkidruidi Hamuul Runetotemille. Löydät hänet Vanhimpain nousemalta kaupungin itäpuolelta. Nouse hissillä kaupungin keskustaan ja kulje sitten siltoja pitkin perille."
+      },
       "summary": "Vie Thunderhornin raportti ylidruidi Hamuul Runetotemille Ukkosjyrkänteelle.",
       "translationMetadata": {
         "fields": {
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.fc644c42822c5f88abab": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

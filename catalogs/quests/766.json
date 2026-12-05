@@ -45,6 +45,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "ff7b4fc2569493860a4773c2ccbb0c05dcafff8be68efdce9bf481c6e980acf7",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -334,9 +339,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "c3ef6ed8b08d325e3176": "Isoisäni kertoi taisteluistaan Mazzranache-nimisen tasankojuoksijan kanssa. Hän kertoi sen demoninpunaisista silmistä, veitsenterävistä kynsistä ja myrkyllisestä puremasta.$b$bKuinkas sattuikaan, törmäsin siihen tasangoilla kulkiessani, ja se puraisi minua pahasti olkapäähän. Olento oli aivan niin hirveä kuin isoisäni kertoi. Pureman tulehduksen hoitoon tarvitsen vaikeasti löydettäviä aineksia: preeriasuden sydämen, tasankopuuman reisiluun, tasankojuoksijan suomun ja syöksylinnun lihasmahan.$b$bPidä kiirettä. Aikaa ei ole hukattavaksi.",
+        "description": "Isoisäni kertoi taisteluistaan Mazzranache-nimisen tasankojuoksijan kanssa. Hän kertoi sen demoninpunaisista silmistä, veitsenterävistä kynsistä ja myrkyllisestä puremasta.\n\nKuinkas sattuikaan, törmäsin siihen tasangoilla kulkiessani, ja se puraisi minua pahasti olkapäähän. Olento oli aivan niin hirveä kuin isoisäni kertoi. Pureman tulehduksen hoitoon tarvitsen vaikeasti löydettäviä aineksia: preeriasuden sydämen, tasankopuuman reisiluun, tasankojuoksijan suomun ja syöksylinnun lihasmahan.\n\nPidä kiirettä. Aikaa ei ole hukattavaksi."
+      },
       "summary": "Vie preeriasuden sydän, tasankopuuman reisiluu, tasankojuoksijan suomu ja syöksylinnun kivipiira Maur Raincallerille Verisorkan kylään.",
       "translationMetadata": {
         "fields": {
+          "dialogue.c3ef6ed8b08d325e3176": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

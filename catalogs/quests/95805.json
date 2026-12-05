@@ -8,6 +8,11 @@
       "scope": "forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "70a50b5119b6982d41c23e6d45375aa2d2cda499afa4877c78f894beae334f44",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -219,9 +224,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "b516bb48e56394611dfb": "Aurinko ja kuu, An'she ja Mu'sha, eivät kuulu maailmaamme kuten elementit, mutta niiden valo antaa meille elämän, opastusta ja toivoa.\n\nOsoitamme kunnioitusta maailman hengille ja yhtä lailla näille kaksosille.\n\nJos tahdot osoittaa kunnioitustasi, vie tämä kytevä suitsuke kaakkoisten kukkuloiden pyhäkölle. Pyhäkkö on piikkikarjuista etelään, ja sieltä näkee ylätasangolle. Pidä kiirettä, jotta ehdit pyhäkölle ennen kuin suitsuke palaa loppuun.\n\nVaro, ettei se kastu!",
+        "description": "Aurinko ja kuu, An'she ja Mu'sha, eivät kuulu maailmaamme kuten elementit, mutta niiden valo antaa meille elämän, opastusta ja toivoa.\n\nOsoitamme kunnioitusta maailman hengille ja yhtä lailla näille kaksosille.\n\nJos tahdot osoittaa kunnioitustasi, vie tämä kytevä suitsuke kaakkoisten kukkuloiden pyhäkölle. Pyhäkkö on piikkikarjuista etelään, ja sieltä näkee ylätasangolle. Pidä kiirettä, jotta ehdit pyhäkölle ennen kuin suitsuke palaa loppuun.\n\nVaro, ettei se kastu!"
+      },
       "summary": "Vie savuava suitsuke An'shen ja Mu'shan pyhätölle kaakkoisille kukkuloille ennen kuin se palaa tuhkaksi kymmenessä minuutissa!",
       "translationMetadata": {
         "fields": {
+          "dialogue.b516bb48e56394611dfb": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

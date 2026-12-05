@@ -34,6 +34,11 @@
       "scope": "classic-era-and-forever",
       "stage": "progress",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "1b418956223c8fcd936600bd253c643ab1af5788f7d7d253291610e1eb2452c4",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -322,9 +327,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "1dacefd5400c3862fa75": "Vain urheimmat taurenit lasketaan lepoon Punaisille kallioille, pyhälle hautapaikallemme. Tämä kunnia suodaan suurille sotureille, jotka auttoivat perustamaan ja puolustamaan Ukkosjyrkännettä, sekä niille, jotka ovat antaneet henkensä heimonsa ja päällikkönsä puolesta.$b$bNyt näyttää siltä, että pyhälle maallemme on tunkeutunut viheliäinen vihollinen. Joukko Harjasselkien tunkeilijoita hävittää hautapaikkaa, ja minä olen jo liian vanha ajamaan heidät pois.$b$bHeidät on karkotettava voimakeinoin, $n.",
+        "description": "Vain urheimmat taurenit lasketaan lepoon Punaisille kallioille, pyhälle hautapaikallemme. Tämä kunnia suodaan suurille sotureille, jotka auttoivat perustamaan ja puolustamaan Ukkosjyrkännettä, sekä niille, jotka ovat antaneet henkensä heimonsa ja päällikkönsä puolesta.\n\nNyt näyttää siltä, että pyhälle maallemme on tunkeutunut viheliäinen vihollinen. Joukko Harjasselkien tunkeilijoita hävittää hautapaikkaa, ja minä olen jo liian vanha ajamaan heidät pois.\n\nHeidät on karkotettava voimakeinoin, {name}."
+      },
       "summary": "Tarunvartija Raintotem pyytää sinua surmaamaan 8 Harjasselän tunkeilijaa Punakallioilla.",
       "translationMetadata": {
         "fields": {
+          "dialogue.1dacefd5400c3862fa75": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

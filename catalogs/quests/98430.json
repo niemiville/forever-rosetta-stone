@@ -16,6 +16,11 @@
       "scope": "forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "5960433a70da61ff29eec998ebf5e1a873eb1a32791321413f7dc1ea34234fdf",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -303,9 +308,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "14bf7066402e2ab38c12": "Tervehdys, $c. Mikä tuo sinut näin syvälle tähän synkkään ja väkivaltaiseen paikkaan?\n\nYlipäällikkö Cairne Bloodhoof lähetti minut tänne osana yritystämme päästä puheisiin tänne asettuneiden gnollien kanssa. Muu osa tehtävästäni on salainen, kuten kaikki muukin, mikä koskee kaukokulkijoita, päällikkömme luotettuja tiedustelijoita.\n\nSinun tarvitsee tietää vain tämä. Sovitteluyrityksemme torjuttiin väkivalloin, ja pelkään päätyväni tänään gnollien ilta-ateriaksi, ellet auta minua pakenemaan.\n\nPystytkö siihen?",
+        "description": "Tervehdys, {class}. Mikä tuo sinut näin syvälle tähän synkkään ja väkivaltaiseen paikkaan?\n\nYlipäällikkö Cairne Bloodhoof lähetti minut tänne osana yritystämme päästä puheisiin tänne asettuneiden gnollien kanssa. Muu osa tehtävästäni on salainen, kuten kaikki muukin, mikä koskee kaukokulkijoita, päällikkömme luotettuja tiedustelijoita.\n\nSinun tarvitsee tietää vain tämä. Sovitteluyrityksemme torjuttiin väkivalloin, ja pelkään päätyväni tänään gnollien ilta-ateriaksi, ellet auta minua pakenemaan.\n\nPystytkö siihen?"
+      },
       "summary": "Auta Perith Stormhoofia pakenemaan Kalvasharjan kalliolta ja kerro Cairne Bloodhoofille Ukkosjyrkänteellä, että Perith on turvassa.",
       "translationMetadata": {
         "fields": {
+          "dialogue.14bf7066402e2ab38c12": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

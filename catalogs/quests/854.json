@@ -14,6 +14,11 @@
       "scope": "classic-era-and-forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "650840e7f2f4c40051ae1456a949e52b7bfdc6ecb4ab8b08fc8c79e95d374b26",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -263,9 +268,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "16cfca26b4d9fa53885b": "Olen nähnyt ennalta tulosi, nuori $c. Tosin ehkä et ole enää aivan niin nuori.$B$BUskon, että sinun on aika jatkaa syvemmälle tähän maahan. Aistin, että sinut on tarkoitettu suuriin tekoihin.$B$BSinun on mentävä Risteykseen. Elämämme kietoutuu örkkien elämään, ja he tarvitsevat apua. Jatka tätä tietä itään ja seuraa sitä sitten pohjoiseen Risteykseen. Etsi muurien sisältä Thork. Hänellä on Maaäidin siunaus.",
+        "description": "Olen nähnyt ennalta tulosi, nuori {class}. Tosin ehkä et ole enää aivan niin nuori.\n\nUskon, että sinun on aika jatkaa syvemmälle tähän maahan. Aistin, että sinut on tarkoitettu suuriin tekoihin.\n\nSinun on mentävä Risteykseen. Elämämme kietoutuu örkkien elämään, ja he tarvitsevat apua. Jatka tätä tietä itään ja seuraa sitä sitten pohjoiseen Risteykseen. Etsi muurien sisältä Thork. Hänellä on Maaäidin siunaus."
+      },
       "summary": "Puhu Thorkille Risteyksessä, Karuilla mailla.",
       "translationMetadata": {
         "fields": {
+          "dialogue.16cfca26b4d9fa53885b": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

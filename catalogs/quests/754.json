@@ -21,6 +21,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "c4ee3c793c8d26e45cd5a92cdc48faf82c0ba5e8d5986e92b99a0b78ea35e75a",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -352,7 +357,8 @@
       "dialogue": {
         "64132f47e5f0213bda2e": "Kuulin teostasi juuri äsken. Kaivon lähistön eläimet juovat jo ahnaasti sen vettä.$B$BOlet tehnyt suuren palveluksen maalle, $N. Samoin koko taurenien kansalle.",
         "c326dc3c7b36f16f7464": "Älä viivyttele, $N. Talvikavion kaivo on puhdistettava!",
-        "d770eb5778236fca15e1": "Olen valmistanut toteemin Talvikavion kaivon puhdistamiseen. Vie se nyt kaivolle ja suorita puhdistusriitti. Löydät kaivon kaakosta, inhottavien hiisien vartioimana!$B$BTehtävä ei ole helppo, mutta se on tehtävä, jos mielimme vielä juoda kaivon vettä.$B$BOnnea matkaan, $N."
+        "d770eb5778236fca15e1": "Olen valmistanut toteemin Talvikavion kaivon puhdistamiseen. Vie se nyt kaivolle ja suorita puhdistusriitti. Löydät kaivon kaakosta, inhottavien hiisien vartioimana!$B$BTehtävä ei ole helppo, mutta se on tehtävä, jos mielimme vielä juoda kaivon vettä.$B$BOnnea matkaan, $N.",
+        "description": "Olen valmistanut toteemin Talvikavion kaivon puhdistamiseen. Vie se nyt kaivolle ja suorita puhdistusriitti. Löydät kaivon kaakosta, inhottavien hiisien vartioimana!\n\nTehtävä ei ole helppo, mutta se on tehtävä, jos mielimme vielä juoda kaivon vettä.\n\nOnnea matkaan, {name}."
       },
       "summary": "Käytä Talvikavion puhdistustoteemia Talvikavion kaivolla ja palaa sitten Mull Thunderhornin luo.",
       "translationMetadata": {
@@ -368,6 +374,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.d770eb5778236fca15e1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

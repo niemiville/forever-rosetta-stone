@@ -46,6 +46,11 @@
       "scope": "forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "01b765efac7ac68f1b60a8cb3cb5bf60ae8e653d7c609a2c504e884398a4db61",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -336,9 +341,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "929a9f77289e48f45c10": "Kuuntele tarkkaan. Me emme luovuta kentaureille ruohonkorttakaan.\n\nMene heidän leiriinsä nyt, ennen kuin he ehtivät levätä ja ratsastaa kyläämme. Surmaa heidät kaikki. Pidä huoli, ettei yksikään pääse pakenemaan Aroille kutsumaan lisää väkeä avukseen.\n\nJos löydät tuon ryöstöjoukon johtajan, tuo minulle hänen päänsä varoitukseksi muille, jotka rohkenisivat astua esi-isiemme maille.",
+        "description": "Kuuntele tarkkaan. Me emme luovuta kentaureille ruohonkorttakaan.\n\nMene heidän leiriinsä nyt, ennen kuin he ehtivät levätä ja ratsastaa kyläämme. Surmaa heidät kaikki. Pidä huoli, ettei yksikään pääse pakenemaan Aroille kutsumaan lisää väkeä avukseen.\n\nJos löydät tuon ryöstöjoukon johtajan, tuo minulle hänen päänsä varoitukseksi muille, jotka rohkenisivat astua esi-isiemme maille."
+      },
       "summary": "Surmaa 6 Galak-kentauria ja 4 Galak-esisoturia. Vie ryöstäjä Herakin pää Baine Bloodhoofille.",
       "translationMetadata": {
         "fields": {
+          "dialogue.929a9f77289e48f45c10": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

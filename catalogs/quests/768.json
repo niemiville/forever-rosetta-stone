@@ -33,6 +33,11 @@
       "scope": "classic-era-and-forever",
       "stage": "progress",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "959e0ed7c9443f35e0bf2a113d4db9e90436637fa104350ba65b6ae3c5e934be",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -322,9 +327,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "2ba5cf16191d6919dfe8": "Terve, nuori ystävä. Silmäsi säihkyvät. Näen, että palat halusta päästä taas tasangoille metsästämään. Tuokoon metsästys kunniaa klaanillesi!$B$BMinä työstän eläinten nahkoja ja teen niistä vaatteita ja haarniskoja Ukkosjyrkänteen väelle.$B$BJos metsästät eläimiä ja tuot minulle niiden nahat, valmistan sinulle jotakin.",
+        "description": "Terve, nuori ystävä. Silmäsi säihkyvät. Näen, että palat halusta päästä taas tasangoille metsästämään. Tuokoon metsästys kunniaa klaanillesi!\n\nMinä työstän eläinten nahkoja ja teen niistä vaatteita ja haarniskoja Ukkosjyrkänteen väelle.\n\nJos metsästät eläimiä ja tuot minulle niiden nahat, valmistan sinulle jotakin."
+      },
       "summary": "Vie 12 palaa ohutta nahkaa Veren Tallstriderille Ukkosjyrkänteelle.",
       "translationMetadata": {
         "fields": {
+          "dialogue.2ba5cf16191d6919dfe8": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

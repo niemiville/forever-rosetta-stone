@@ -14,6 +14,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "714aa7241c79af0ca3593da463fe9722c2eecc9331220ff055748bff445d9f4e",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -263,9 +268,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "26746fbf747aa1f24bc9": "Ansaitaksesi Ukkosjyrkänteen vanhimpien hyväksynnän sinun on seuraavaksi suoritettava Viisauden riitti.$b$bNyt kun olet suorittanut Näyn riitin, Punaisten kallioiden esi-isien henget antavat sinulle esivanhempiemme siunauksen. Vain Näkijöiden vettä juoneet voivat saada siunauksen.$b$bLähde Ukkosjyrkänteeltä itään Punaisille kallioille ja etsi sieltä esi-isän henki, $n.",
+        "description": "Ansaitaksesi Ukkosjyrkänteen vanhimpien hyväksynnän sinun on seuraavaksi suoritettava Viisauden riitti.\n\nNyt kun olet suorittanut Näyn riitin, Punaisten kallioiden esi-isien henget antavat sinulle esivanhempiemme siunauksen. Vain Näkijöiden vettä juoneet voivat saada siunauksen.\n\nLähde Ukkosjyrkänteeltä itään Punaisille kallioille ja etsi sieltä esi-isän henki, {name}."
+      },
       "summary": "Matkusta Punakallioille Ukkosjyrkänteen itäpuolelle ja puhu esi-isien hengelle.",
       "translationMetadata": {
         "fields": {
+          "dialogue.26746fbf747aa1f24bc9": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

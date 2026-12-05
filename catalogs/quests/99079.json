@@ -16,6 +16,11 @@
       "scope": "forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "1955d4bf55fe03fef4673a84c2cf9dd6cb6a8de2f40557c2d8da7e6d95f50e44",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -266,9 +271,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "0caed135bfeecc9aa6de": "Kaukokulkijat ovat kansamme luotetuimpia tiedustelijoita. He ovat uskollisia yksin ylipäällikölle, mutta nuori Baine pyytää toisinaan heitä avukseen.\n\nNäin on käynyt nytkin. Kaukokulkija Malah lähetettiin kolme päivää sitten itärajamme tuntumaan. Hänen piti palata eilen illalla, mutta hänestä ei näkynyt jälkeäkään. Tällaisessa tilanteessa velvollisuutemme on varmistaa, että hän on turvassa.\n\nMinun on huolehdittava kylän turvallisuudesta. Näytä, mihin pystyt, ja etsi Malah. Tunnistat hänet otsanauhasta ja sulin koristellusta sauvasta. Ne ovat kaukokulkijoiden tunnuksia.",
+        "description": "Kaukokulkijat ovat kansamme luotetuimpia tiedustelijoita. He ovat uskollisia yksin ylipäällikölle, mutta nuori Baine pyytää toisinaan heitä avukseen.\n\nNäin on käynyt nytkin. Kaukokulkija Malah lähetettiin kolme päivää sitten itärajamme tuntumaan. Hänen piti palata eilen illalla, mutta hänestä ei näkynyt jälkeäkään. Tällaisessa tilanteessa velvollisuutemme on varmistaa, että hän on turvassa.\n\nMinun on huolehdittava kylän turvallisuudesta. Näytä, mihin pystyt, ja etsi Malah. Tunnistat hänet otsanauhasta ja sulin koristellusta sauvasta. Ne ovat kaukokulkijoiden tunnuksia."
+      },
       "summary": "Etsi pitkänkulkija Malah Longwind Verisorkan kylän itäpuolelta, Mulgoren rajan tuntumasta.",
       "translationMetadata": {
         "fields": {
+          "dialogue.0caed135bfeecc9aa6de": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

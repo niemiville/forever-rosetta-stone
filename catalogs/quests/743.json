@@ -20,6 +20,11 @@
       "stage": "complete",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "dfae321e0615897a772672027effc4e1b143346f7869719b552603c31c22ac4b",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "f27faec7076966515bb0": {
       "lineId": "q:743:accept",
       "npcId": 2985,
@@ -324,6 +329,7 @@
     "fiFI": {
       "dialogue": {
         "c476b8e9baf19aace2a5": "Hyvin tehty, $N. Vaikutat valmiilta jatkamaan matkaasi. Olkoon tuuli aina selkäsi takana.",
+        "description": "Kiitos, että ehdit jutella kanssani, {name}. Olen Ruul, soturi ja opettaja.\n\nOlet selvästi siinä iässä, että sinun on aika valmistautua koitoksiisi, jos aiot seikkailla kauemmas Mulgoresta.\n\nJos haluat koetella voimiasi, etsi ensin Tuulivihan harpyijat kaakosta. Ne pesivät vuorten rinteillä, kaukana tiestä.\n\nNe ovat ikiaikaisia vihollisiamme täällä Mulgoressa. Niitä vastaan saat selville, mihin pystyt.",
         "f27faec7076966515bb0": "Kiitos, että ehdit jutella kanssani, $N. Olen Ruul, soturi ja opettaja.$B$BOlet selvästi siinä iässä, että sinun on aika valmistautua koitoksiisi, jos aiot seikkailla kauemmas Mulgoresta.$B$BJos haluat koetella voimiasi, etsi ensin Tuulivihan harpyijat kaakosta. Ne pesivät vuorten rinteillä, kaukana tiestä.$B$BNe ovat ikiaikaisia vihollisiamme täällä Mulgoressa. Niitä vastaan saat selville, mihin pystyt.",
         "f3218eccf3ae0ed4b005": "Tuulivihan harpyijat ovat hengenvaarallisia vastustajia. Taisteluintoa suurempi niillä on vain tuoreen lihan himo."
       },
@@ -331,6 +337,11 @@
       "translationMetadata": {
         "fields": {
           "dialogue.c476b8e9baf19aace2a5": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

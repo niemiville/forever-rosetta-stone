@@ -37,6 +37,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "8568fafc2fb334406efa2d6e5d464a33dd1eebc7da879bd33593d64b6b01d22c",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -326,9 +331,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "d27c13eb177eea842dcf": "Suorittaaksesi Näyn riitin sinun on kerättävä ainekset Näkijöiden veteen.$b$bTarvitsen kaivokiviä, joita löytyy Mulgoren kaivojen ympäriltä. Lisään niiden joukkoon meripihkasiemeniä, joita putoaa maamme jykevien puiden juurelle.$b$bAineksissa on taikaa. Kun niistä haudutetun juoman nauttii heimon tulen äärellä, saa näyn. Seuraa näkyä, niin se johdattaa sinut tämän pyhän tehtävän seuraavaan vaiheeseen.",
+        "description": "Suorittaaksesi Näyn riitin sinun on kerättävä ainekset Näkijöiden veteen.\n\nTarvitsen kaivokiviä, joita löytyy Mulgoren kaivojen ympäriltä. Lisään niiden joukkoon meripihkasiemeniä, joita putoaa maamme jykevien puiden juurelle.\n\nAineksissa on taikaa. Kun niistä haudutetun juoman nauttii heimon tulen äärellä, saa näyn. Seuraa näkyä, niin se johdattaa sinut tämän pyhän tehtävän seuraavaan vaiheeseen."
+      },
       "summary": "Kerää 2 kaivokiveä ja 2 meripihkajyvää ja vie ne Zarlman Two-Moonsille Verisorkan kylään.",
       "translationMetadata": {
         "fields": {
+          "dialogue.d27c13eb177eea842dcf": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

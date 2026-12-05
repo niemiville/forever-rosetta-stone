@@ -15,6 +15,11 @@
       "stage": "progress",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "64440ed3200b472281be35d58f390c474b95159c143bf54f14ef1ab3618a202d",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "fb0c56fcdde4c1d9644b": {
       "lineId": "q:763:complete",
       "npcId": 2993,
@@ -310,9 +315,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "98503f035daacdec5c6c": "Jotta voit jatkaa Maaäidin riittejä, sinun on selvittävä vielä kahdesta koitoksesta. Sinun on aika kartuttaa kokemustasi, $n.$b$bMatkusta Verisorkan kylään ja etsi päällikkö Baine Bloodhoof, Cairnen poika. Siellä voit jatkaa matkaasi ja ansaita Ukkosjyrkänteen vanhimpien hyväksynnän.$b$bVie tämä toteemi Bainelle. Hän tunnistaa kaiverrukseni ja auttaa sinua eteenpäin.$b$bSeuraa Narachen leiristä lähtevää tietä ja pidä kiirettä. Älä poikkea tieltä, tai eksyt.",
+        "description": "Jotta voit jatkaa Maaäidin riittejä, sinun on selvittävä vielä kahdesta koitoksesta. Sinun on aika kartuttaa kokemustasi, {name}.\n\nMatkusta Verisorkan kylään ja etsi päällikkö Baine Bloodhoof, Cairnen poika. Siellä voit jatkaa matkaasi ja ansaita Ukkosjyrkänteen vanhimpien hyväksynnän.\n\nVie tämä toteemi Bainelle. Hän tunnistaa kaiverrukseni ja auttaa sinua eteenpäin.\n\nSeuraa Narachen leiristä lähtevää tietä ja pidä kiirettä. Älä poikkea tieltä, tai eksyt."
+      },
       "summary": "Vie Hawkwindin toteemi Baine Bloodhoofille Verisorkan kylään. Seuraa Narachen leiristä lähtevää tietä.",
       "translationMetadata": {
         "fields": {
+          "dialogue.98503f035daacdec5c6c": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

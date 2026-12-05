@@ -29,6 +29,11 @@
       "stage": "complete",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "68f04602518e47b2902cf4f0ccdcdc2e420a5473990bbc9c51e7581500d8329e",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "facee8bc3f98faac75d4": {
       "contributionId": 24302,
       "lineId": "q:76240:accept",
@@ -326,9 +331,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "description": "Minulla on vielä yksi ajatus, joka saattaa auttaa. Uskon yhä, että sinussa piilee lahjakkuutta. Koetetaan houkutella se esiin kiertotietä.\n\nHanki raaka säihkypikkukala ja tuo se tänne. Perkaa ja fileoi se näillä tikareilla. Älä mieti liikaa. Anna vaistosi ohjata.",
+        "facee8bc3f98faac75d4": "Minulla on vielä yksi ajatus, joka saattaa auttaa. Uskon yhä, että sinussa piilee lahjakkuutta. Koetetaan houkutella se esiin kiertotietä.\n\nHanki raaka säihkypikkukala ja tuo se tänne. Perkaa ja fileoi se näillä tikareilla. Älä mieti liikaa. Anna vaistosi ohjata."
+      },
       "summary": "Osta tai pyydä raaka kiiltävä pikkukala ja fileoi se veitsisarjalla Boarton Shadetotemin edessä Ukkosjyrkänteellä.",
       "translationMetadata": {
         "fields": {
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.facee8bc3f98faac75d4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

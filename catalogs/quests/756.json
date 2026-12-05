@@ -31,6 +31,11 @@
       "stage": "accept",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "b9dc5785bbd0ab2477f042b7f16f13f49ef8dd646271b639c94d792376933566",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "fb7364903d20f4162697": {
       "lineId": "q:756:complete",
       "npcId": 2948,
@@ -329,6 +334,7 @@
       "dialogue": {
         "72258e4a63e4c888f8f6": "$N, saitko kynnet, joita lähetin keräämään? Ukkossarven kaivo saastuu tunti tunnilta!",
         "9ccd486194624569e299": "Ukkossarven puhdistustoteemia varten tarvitset Mulgoren tasankojen petojen kynsiä. Metsästä preerian väijyjiä ja tasankopuumia, kerää niiden kynnet ja palaa luokseni.$B$BPreerian väijyjiä ja tasankopuumia löydät idästä ja lännestä.",
+        "description": "Ukkossarven puhdistustoteemia varten tarvitset Mulgoren tasankojen petojen kynsiä. Metsästä preerian väijyjiä ja tasankopuumia, kerää niiden kynnet ja palaa luokseni.\n\nPreerian väijyjiä ja tasankopuumia löydät idästä ja lännestä.",
         "fb7364903d20f4162697": "Kiitos, $N. Näiden petojen puhdas vaisto on välttämätön seuraavan puhdistustoteemin valmistamisessa.$B$BHiidet eivät koskaan opi eroa maan kanssa kamppailun ja sen kanssa sovussa elämisen välillä."
       },
       "summary": "Vie Mull Thunderhornille 6 väijyjän kynttä ja 6 puuman kynttä.",
@@ -340,6 +346,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.9ccd486194624569e299": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

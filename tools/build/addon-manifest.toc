@@ -32,6 +32,7 @@ tooltips/localized-tooltip-formats.lua
 database/localized-item-data.lua
 locales/tooltips/cs-cz.lua
 locales/tooltips/da-dk.lua
+locales/tooltips/fi-fi.lua
 locales/tooltips/hr-hr.lua
 locales/tooltips/it-it.lua
 locales/tooltips/pl-pl.lua
@@ -83,4 +84,5 @@ books/book-reader.lua
 quests/quest-panel.xml
 quests/quest-ui.lua
 core/controller.lua
+core/target-hud.lua
 core.lua

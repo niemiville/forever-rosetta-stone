@@ -77,6 +77,18 @@
         }
       }
     },
+    "fiFI": {
+      "name": "Voit valita yhden näistä palkinnoista:",
+      "translationMetadata": {
+        "fields": {
+          "name": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "frFR": {
       "name": "Vous pourrez choisir une de ces récompenses :",
       "translationMetadata": {

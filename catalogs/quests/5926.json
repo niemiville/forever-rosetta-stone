@@ -13,6 +13,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "43a430ffbb7c802925b9e3de2848e14926f0862298709f38c726480888023ebf",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -262,9 +267,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "839bb6e06a705ac8b257": "Anteeksi, ystävä...$B$BSain kuulla, että Turak Runetotem on pyytänyt saada puhua kanssasi. Druidikoulutuksessasi taitaa alkaa uusi vaihe, ja Turak aikoo opettaa sinua henkilökohtaisesti. Hän on yksi arkkidruidin avustajista ja tunnetaan viisaana ja kärsivällisenä druidina. Saat häneltä hyvää opetusta.$B$BLöydät hänet Ukkosjyrkänteeltä Vanhimpain nousemalta, Cenarionin piirin pääteltasta.",
+        "description": "Anteeksi, ystävä...\n\nSain kuulla, että Turak Runetotem on pyytänyt saada puhua kanssasi. Druidikoulutuksessasi taitaa alkaa uusi vaihe, ja Turak aikoo opettaa sinua henkilökohtaisesti. Hän on yksi arkkidruidin avustajista ja tunnetaan viisaana ja kärsivällisenä druidina. Saat häneltä hyvää opetusta.\n\nLöydät hänet Ukkosjyrkänteeltä Vanhimpain nousemalta, Cenarionin piirin pääteltasta."
+      },
       "summary": "Puhu Turak Runetotemille Ukkosjyrkänteen Vanhimpien kukkulalla.",
       "translationMetadata": {
         "fields": {
+          "dialogue.839bb6e06a705ac8b257": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

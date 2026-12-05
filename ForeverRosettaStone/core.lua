@@ -217,6 +217,7 @@ local function Initialize()
         handleEvent(nil, event)
     end)
     if not Addon:MoveLifecycle("initialize.ready") then return end
+    if Addon.InstallTargetHUD then Addon:InstallTargetHUD() end
     Addon:RefreshSelection()
 end
 

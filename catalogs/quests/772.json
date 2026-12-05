@@ -14,6 +14,11 @@
       "scope": "classic-era-and-forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "0fa62ee931e932c77a6781cc6e30fc481f2d774e0607f4667379fb968f469d51",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -263,9 +268,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "06e7e0f3eb9d6820fcd7": "Annan sinulle nyt Näkijöiden veden.$b$bKun olet valmis, juo pyhää vettä heimon tulen äärellä. Juotuasi saat odottaa hetken, ennen kuin näky ilmestyy tulen edustalle.$b$bSitten on sinusta kiinni, seuraatko näkyä kohti kohtaloasi...",
+        "description": "Annan sinulle nyt Näkijöiden veden.\n\nKun olet valmis, juo pyhää vettä heimon tulen äärellä. Juotuasi saat odottaa hetken, ennen kuin näky ilmestyy tulen edustalle.\n\nSitten on sinusta kiinni, seuraatko näkyä kohti kohtaloasi..."
+      },
       "summary": "Juo näkijöiden vesi heimon nuotion äärellä Verisorkan kylässä. Kun näky ilmestyy, seuraa sitä.",
       "translationMetadata": {
         "fields": {
+          "dialogue.06e7e0f3eb9d6820fcd7": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

@@ -16,6 +16,11 @@
       "scope": "forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "bc2b9fb9ad2a965b83842a7e4485cb447bfcd6c4d92e053debf989e58359abb1",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -267,9 +272,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "8a816813c5a560a49e2c": "Suunnassa, josta Malahin selkään osuneet nuolet näyttävät tulleen, erottuu vastikään pystytetty kentaurien leiri. Siellä käy sen verran vilinä, että pieni ryöstöjoukko lienee päässyt Mulgoreen.\n\nKaukokulkijan käsi puristaa yhä raporttia. Urho Wildrunner haluaa kuulla sekä Malahin kohtalosta että hänen surmaajistaan.",
+        "description": "Suunnassa, josta Malahin selkään osuneet nuolet näyttävät tulleen, erottuu vastikään pystytetty kentaurien leiri. Siellä käy sen verran vilinä, että pieni ryöstöjoukko lienee päässyt Mulgoreen.\n\nKaukokulkijan käsi puristaa yhä raporttia. Urho Wildrunner haluaa kuulla sekä Malahin kohtalosta että hänen surmaajistaan."
+      },
       "summary": "Vie pitkänkulkija Malahin raportti soturi Wildrunnerille Verisorkan kylään.",
       "translationMetadata": {
         "fields": {
+          "dialogue.8a816813c5a560a49e2c": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

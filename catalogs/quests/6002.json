@@ -20,6 +20,11 @@
       "scope": "classic-era-and-forever",
       "stage": "progress",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "3413d250e48b27bd518bb180a18d1712657687726a5e100c16b965e83ed7208b",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -383,9 +388,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "345dd9d6e205affe3a88": "Aroilla Taurajosta länteen, aivan Mulgoren rajan tuntumassa, on kuupetokivi. Kuupedot ovat erikoisia otuksia, jotka eivät ole kotoisin näiltä mailta. Kun ripottelet kivelle Cenarionin kuupölyä, kiven puolustaja Lunaclaw asettuu sinua vastaan. Lunaclaw kätkee sisäänsä voiman, jota sinun on osattava käyttää Kynnen oppilaana.$B$BOlet ansainnut oikeuden käyttää tätä Cenarionin kuupölyä, $N... Näytä nyt, että olet ansainnut myös druidilta vaadittavan ruumiin ja sydämen voiman!",
+        "description": "Aroilla Taurajosta länteen, aivan Mulgoren rajan tuntumassa, on kuupetokivi. Kuupedot ovat erikoisia otuksia, jotka eivät ole kotoisin näiltä mailta. Kun ripottelet kivelle Cenarionin kuupölyä, kiven puolustaja Lunaclaw asettuu sinua vastaan. Lunaclaw kätkee sisäänsä voiman, jota sinun on osattava käyttää Kynnen oppilaana.\n\nOlet ansainnut oikeuden käyttää tätä Cenarionin kuupölyä, {name}... Näytä nyt, että olet ansainnut myös druidilta vaadittavan ruumiin ja sydämen voiman!"
+      },
       "summary": "Käytä Cenarionin kuupölyä kuupöllön kivellä Mulgoren ja Karujen maiden välissä, niin saat Lunaclaw’n esiin. Kohtaa Lunaclaw ja ansaitse sen ruumiin ja sydämen voima.\n\nPuhu sitten Turak Runetotemille Ukkosjyrkänteellä.",
       "translationMetadata": {
         "fields": {
+          "dialogue.345dd9d6e205affe3a88": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

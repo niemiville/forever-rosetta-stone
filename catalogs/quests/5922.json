@@ -6,6 +6,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "7fa3c1d21566eeb27d402e4e32a86f90e43f7319627b9ad418fd124d1615ddfd",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -212,9 +217,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "9524cf8d6df58e683381": "Kaikki druidit ovat tervetulleita Kuunlehdon pyhille maille, niin taurenit kuin yöhaltiatkin. Kuunlehdon suojelija, vartija Remulos, pitää huolta kaikista siellä talviunta nukkuvista druideista. Nyt kun opettelet Kynnen taitoja, opetan sinulle loitsun, jolla voit siirtyä sinne. Lausu se aina, kun kaipaat Kuunlehdon viisautta tai lohtua.$B$BEnsimmäinen oppituntisi odottaa Kuunlehdossa. Etsi Yönsuojasta Dendrite Starblaze ja puhu hänen kanssaan tiestä, jolle olet lähtenyt. Onnea matkaan, nuori druidi.",
+        "description": "Kaikki druidit ovat tervetulleita Kuunlehdon pyhille maille, niin taurenit kuin yöhaltiatkin. Kuunlehdon suojelija, vartija Remulos, pitää huolta kaikista siellä talviunta nukkuvista druideista. Nyt kun opettelet Kynnen taitoja, opetan sinulle loitsun, jolla voit siirtyä sinne. Lausu se aina, kun kaipaat Kuunlehdon viisautta tai lohtua.\n\nEnsimmäinen oppituntisi odottaa Kuunlehdossa. Etsi Yönsuojasta Dendrite Starblaze ja puhu hänen kanssaan tiestä, jolle olet lähtenyt. Onnea matkaan, nuori druidi."
+      },
       "summary": "Matkusta Kuunlehtoon loitsulla Siirtyminen: Kuunlehto. Puhu perillä Dendrite Starblazelle Yösuojan kylässä.",
       "translationMetadata": {
         "fields": {
+          "dialogue.9524cf8d6df58e683381": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

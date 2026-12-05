@@ -33,6 +33,11 @@
       "scope": "classic-era-and-forever",
       "stage": "progress",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "0d986ed2abb0e34b5df19b88d5e675cc3343dc7b8718a9946d4314bea2254d31",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -323,9 +328,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "065f08e0ad70fee5b47d": "$N, olen kuullut sinusta, tulokas. Ehkä juuri sinä voit auttaa meitä siinä, missä muut ovat epäonnistuneet.$B$BMe taurenit olemme raivanneet tästä maasta itsellemme kodin, ja olemme maksaneet siitä kovan hinnan. Päällikkö Sharptusk Thornmantlen johtamat Okaterän rotkon Harjasselät käyvät yhä sotaa meitä vastaan ja tekevät elämästämme vaikeaa. Käsken sinun tuoda minulle päällikön pään!$B$BLöydät hänet idässä sijaitsevan rotkon tilapäisestä kylästä.",
+        "description": "{name}, olen kuullut sinusta, tulokas. Ehkä juuri sinä voit auttaa meitä siinä, missä muut ovat epäonnistuneet.\n\nMe taurenit olemme raivanneet tästä maasta itsellemme kodin, ja olemme maksaneet siitä kovan hinnan. Päällikkö Sharptusk Thornmantlen johtamat Okaterän rotkon Harjasselät käyvät yhä sotaa meitä vastaan ja tekevät elämästämme vaikeaa. Käsken sinun tuoda minulle päällikön pään!\n\nLöydät hänet idässä sijaitsevan rotkon tilapäisestä kylästä."
+      },
       "summary": "Vie päällikkö Sharptusk Thornmantlen pää soturi Windfeatherille Punapilven ylätasangolle.",
       "translationMetadata": {
         "fields": {
+          "dialogue.065f08e0ad70fee5b47d": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

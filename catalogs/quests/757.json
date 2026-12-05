@@ -33,6 +33,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "d8ea25a8a9fd4fc664dbf60fcb793efa152349a2e9f67c56ad6baf7723c18884",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -325,7 +330,8 @@
       "dialogue": {
         "54fa0bf254d8fbf9197e": "Olet läpäissyt Maaäidin riittien ensimmäisen koitoksen. Heimo on sinusta ylpeä.",
         "b6d2c6dec00ec1bc72ce": "Oletko suorittanut Voiman riitin, $n? Tarvitsen todisteen urheudestasi heimomme vihollisia, Harjasselkiä, vastaan.",
-        "d1ba899052d266c63095": "Maaäidin riitit ovat askelia, jotka nuoren taurenin on otettava ansaitakseen Ukkosjyrkänteen kunnioituksen.$b$bEnsimmäisenä on suoritettava Voiman riitti. Siinä osoitat rohkeutesi surmaamalla heimon vihollisia.$b$bIdässä Okaterän rotkon Harjasselät tunkeutuvat heimon maille. He väijyttävät metsästysseurueitamme ja varastavat kylästä pimeän turvin.$b$bNäytä urheutesi. Surmaa nuo lurjukset ja palaa päällikön luo Narachen leiriin heidän vyönsä mukanasi, todisteena teoistasi."
+        "d1ba899052d266c63095": "Maaäidin riitit ovat askelia, jotka nuoren taurenin on otettava ansaitakseen Ukkosjyrkänteen kunnioituksen.$b$bEnsimmäisenä on suoritettava Voiman riitti. Siinä osoitat rohkeutesi surmaamalla heimon vihollisia.$b$bIdässä Okaterän rotkon Harjasselät tunkeutuvat heimon maille. He väijyttävät metsästysseurueitamme ja varastavat kylästä pimeän turvin.$b$bNäytä urheutesi. Surmaa nuo lurjukset ja palaa päällikön luo Narachen leiriin heidän vyönsä mukanasi, todisteena teoistasi.",
+        "description": "Maaäidin riitit ovat askelia, jotka nuoren taurenin on otettava ansaitakseen Ukkosjyrkänteen kunnioituksen.\n\nEnsimmäisenä on suoritettava Voiman riitti. Siinä osoitat rohkeutesi surmaamalla heimon vihollisia.\n\nIdässä Okaterän rotkon Harjasselät tunkeutuvat heimon maille. He väijyttävät metsästysseurueitamme ja varastavat kylästä pimeän turvin.\n\nNäytä urheutesi. Surmaa nuo lurjukset ja palaa päällikön luo Narachen leiriin heidän vyönsä mukanasi, todisteena teoistasi."
       },
       "summary": "Surmaa Harjasselän joukkoja Okaterän rotkossa ja vie 12 Harjasselän vyötä päällikkö Hawkwindille Narachen leiriin.",
       "translationMetadata": {
@@ -341,6 +347,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.d1ba899052d266c63095": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

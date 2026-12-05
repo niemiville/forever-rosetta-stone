@@ -1,6 +1,6 @@
 local _, Addon = ...
 
--- Settings follow the game client's language, not the selected translation language.
+-- Finnish settings are available when Finnish is selected in the addon.
 -- English feature names and descriptions live in Addon.features (settings/settings.lua).
 local translations = {
     enUS = {
@@ -49,6 +49,91 @@ local translations = {
         groups = { Quests = "Quests", Items = "Items", Spells = "Spells", Talents = "Talents", NPCs = "NPCs",
             Locations = "Locations", Collections = "Collections", Character = "Character", Professions = "Professions", Books = "Books" },
         features = {},
+    },
+    fiFI = {
+        text = {
+            tooltipLayout = "Vihjetekstien asettelu",
+            tooltipContent = "Vihjetekstien sisältö",
+            tooltipHold = "Näytä käännös näppäintä painettaessa",
+            tooltipHoldHint = "Näyttää vihjetekstin käännöksen, kun pidät määritettyä näppäintä tai ohjaimen painiketta pohjassa.",
+            tooltipHoldKey = "Näytä painamalla (näppäimistö)",
+            tooltipHoldGamepad = "Näytä painamalla (peliohjain)",
+            tooltipHoldAssign = "Määritä",
+            tooltipHoldUnassigned = "Määrittämättä",
+            tooltipHoldKeyPrompt = "Pidä yhtä tai useampaa näppäintä pohjassa ja vapauta ne. Peruuta painamalla Esc.",
+            tooltipHoldGamepadPrompt = "Pidä yhtä tai useampaa ohjaimen painiketta pohjassa ja vapauta ne. Peruuta painamalla Esc.",
+            belowOriginal = "Alkuperäisen alla",
+            aboveOriginal = "Alkuperäisen yläpuolella",
+            translationHeader = "Näytä käännöksen otsake",
+            translationHeaderHint = "Näyttää käännöksen kielen ja FRS-kuvakkeen käännetyn vihjetekstin yläpuolella.",
+            questBugged = "Tässä tehtävässä on virhe",
+            reportTranslation = "Ilmoita käännösvirheestä",
+            translation = "Käännös", language = "Käännöskieli",
+            languageHint = "Valitse käännösten kieli. Pelin kieli säilyy ennallaan.",
+            separate = "Erillinen vihjeteksti",
+            separateHint = "Näyttää käännöksen omassa ikkunassaan alkuperäisen vieressä.",
+            stackedTranslationFirst = "Käännös ensin",
+            stackedTranslationFirstHint = "Näyttää käännöksen alkuperäisen yläpuolella, kun tekstit ovat samassa vihjeikkunassa.",
+            translationOnly = "Näytä vain käännös",
+            translationOnlyHint = "Näyttää käännöksen alkuperäisen vihjetekstin paikalla, kun käännös on saatavilla.",
+            nameOnlyHint = "Näyttää käännetyn nimen.",
+            modeOff = "Pois",
+            modeName = "Vain nimi",
+            modeFull = "Kaikki tiedot",
+            offHint = "Näyttää alkuperäisen vihjetekstin.",
+            auraHint = "Kääntää vahvistusten ja heikennysten nimet, vaikutukset ja jäljellä olevan ajan.",
+            auraTooltips = "Aurojen vihjetekstit",
+            npcPosition = "Hahmon erillisen vihjetekstin sijainti",
+            npcPositionHint = "Valitse, missä pelihahmon käännös näkyy. Käytettävissä oleva tila riippuu vihjeikkunan sijainnista muokkaustilassa.",
+            top = "Ylhäällä", left = "Vasemmalla", right = "Oikealla", bottom = "Alhaalla",
+            liveOn = "Käytössä", liveSettings = "Asetukset pelatessa",
+            liveHint = "Pidä asetukset avoinna käyttäessäsi loitsukirjaa, kykyjä tai muita peli-ikkunoita.",
+            openConsole = "Avaa konsoli", preview = "Vihjetekstin esikatselu",
+            resetPrompt = "Palautetaanko Forever Rosetta Stonen käännösasetukset oletuksiin? Tallenteet, virhelokit, minikarttakuvakkeen sijainti ja muut lisäosat säilyvät.",
+            resetAccept = "Palauta lisäosan asetukset",
+            minimapClick = "Vasen napsautus: asetukset", minimapDrag = "Vedä kuvaketta minikartalla",
+            minimapInspect = "Vaihto + oikea napsautus: tallenna asetuksia avaamatta",
+        },
+        groups = { Quests = "Tehtävät", Items = "Esineet", Spells = "Loitsut", Talents = "Kyvyt", NPCs = "Pelihahmot",
+            Locations = "Sijainnit", Collections = "Kokoelmat", Character = "Hahmo", Professions = "Ammatit", Books = "Kirjat" },
+        features = {
+            taxiNodeTooltip = { "Lentokartan kohteet", "Näyttää kohteen nimen ja nykyisessä lentopisteessä tekstin ”Olet tässä”." },
+            recipeTrackerTooltip = { "Seuratut reseptit", "Näyttää reseptien käännetyt nimet ja ajantasaiset ainesosamäärät, kun osoitat seurattua reseptiä." },
+            recipeListTooltip = { "Reseptiluettelo", "Näyttää reseptin käännetyn nimen, kun osoitat sitä ammatin reseptiluettelossa." },
+            recipeCategoryTooltip = { "Reseptien ryhmät", "Näyttää ryhmän käännetyn nimen, kun osoitat sitä ammatin resepteissä." },
+            questPanel = { "Tehtäväpaneeli", "Näyttää käännöksen kartan tehtävätietojen ja pelihahmojen tehtäväikkunoiden vieressä." },
+            questAutoOpen = { "Avaa tehtävien käännös automaattisesti", "Avaa käännöksen kartan tehtävätiedoissa ja pelihahmon tarjotessa tehtävää. Voit avata käännöksen myös kirjanmerkillä." },
+            questProgressAutoOpen = { "Avaa tehtävän etenemisen keskustelu automaattisesti", "Avaa käännöksen, kun pelihahmo kysyy meneillään olevasta tehtävästä. Voit avata käännöksen myös kirjanmerkillä." },
+            questRewardAutoOpen = { "Avaa tehtävän palautuskeskustelu automaattisesti", "Avaa käännöksen tehtävän palautusikkunassa. Voit avata käännöksen myös kirjanmerkillä." },
+            questTooltip = { "Tehtäväluettelon vihjetekstit", "Näyttää tehtäväluettelon ja keskustelulinkkien käännökset valitulla asettelulla." },
+            mapQuestTooltip = { "Kartan tehtävien vihjetekstit", "Näyttää käännetyn tehtävänimen ja ajantasaiset tavoitteet maailmankartan tehtävämerkin vieressä." },
+            rewardComparison = { "Palkintojen vertailu", "Vertaa palkintoesineitä käyttäen niiden käännettyjä nimiä. Edellyttää tehtäväpaneelia." },
+            itemTooltip = { "Esineiden vihjetekstit", "Näyttää esineen vihjetekstin ja vertailut käännettyinä alkuperäisen vieressä." },
+            spellTooltip = { "Loitsujen vihjetekstit", "Näyttää loitsun käännetyn vihjetekstin ajantasaisilla pelin arvoilla." },
+            talentTooltip = { "Kykyjen vihjetekstit", "Näyttää kyvyn käännetyn nimen ja kuvauksen alkuperäisen vieressä." },
+            npcTooltip = { "Pelihahmojen vihjetekstit", "Näyttää olennon käännetyn nimen samassa tai erillisessä vihjeikkunassa. Pelaajien nimet ja lemmikkien omat nimet säilyvät ennallaan." },
+            playerTooltip = { "Pelaajien vihjetekstit", "Kääntää pelaajan luokan, rodun ja tasomerkinnän. Pelaajan nimi säilyy ennallaan." },
+            gossipOptionTooltip = { "Pelihahmojen keskusteluvalinnat", "Näyttää keskusteluvalinnan käännöksen, kun osoitat tai kohdistat siihen ja peli pystyy tunnistamaan valinnan." },
+            questTrackerTooltip = { "Tehtäväseuranta", "Näyttää käännetyn tehtävätiedon ja ajantasaisen etenemisen seurannassa." },
+            questOfferTooltip = { "Tarjotut tehtävät", "Näyttää käännetyn otsikon, kun osoitat tai kohdistat pelihahmon tarjoamaan tehtävään." },
+            minimapQuestTooltip = { "Minikartan tehtävät", "Näyttää käännetyn otsikon tunnistetun minikartan tehtävämerkin vieressä." },
+            minimapLocationTooltip = { "Minikartan sijainti", "Näyttää alueen ja osa-alueen nimet valitulla vihjetekstiasettelulla." },
+            mountTooltip = { "Ratsujen vihjetekstit", "Näyttää ratsujen ja niiden kutsuloitsujen käännökset." },
+            petTooltip = { "Seuralaislemmikkien vihjetekstit", "Näyttää tunnistetun seuralaislemmikin lajinimen käännettynä." },
+            appearanceTooltip = { "Ulkoasujen vihjetekstit", "Kääntää tunnistettujen esineiden ulkoasut ja yhteiset vihjetekstit." },
+            appearanceSlotTooltip = { "Ulkoasujen ryhmät", "Näyttää varusteryhmien nimet käännettyinä, kun osoitat ulkoasujen luokkapainiketta." },
+            activityTooltip = { "Ryhmähaun kohteet", "Näyttää luolastojen, taistelukenttien ja alueiden käännetyt nimet, kun osoitat ryhmähaun kohdetta." },
+            locationTooltip = { "Tehtäväluettelon paikannimet", "Näyttää paikannimen käännettynä, kun osoitat tai kohdistat tehtäväluettelon sijaintiotsikkoon." },
+            mapLocationLabel = { "Kartan paikannimet osoitettaessa", "Näyttää käännöksen alkuperäisen paikannimen alla, kun tutkit maailmankarttaa." },
+            mapDropdown = { "Karttavalikon paikannimet", "Näyttää käännöksen osoitetun tai kohdistetun paikannimen vieressä kartan valikossa." },
+            trackingMenu = { "Minikartan seuranta-asetukset", "Näyttää käännöksen, kun osoitat tai kohdistat seurantavalintaan. Seurantaloitsut käyttävät valittua kieltä." },
+            mapContext = { "Avoinna olevan kartan sijainti", "Näyttää kartan sijainnin kartan paikannimen yläpuolella." },
+            playerLocation = { "Hahmon sijainti", "Lisää sijainnin käännöksen valkoisella hahmon koordinaattiriville, kun rivillä näkyy paikannimi." },
+            bookPanel = { "Kirjapaneeli", "Näyttää kirjan käännetyn otsikon ja sivun alkuperäisen lukuikkunan vieressä." },
+            bookAutoOpen = { "Avaa kirjan käännös automaattisesti", "Avaa käännöksen avatessasi kirjan tai muun luettavan esineen. Voit avata käännöksen myös kirjanmerkillä." },
+            bookTooltip = { "Kirjojen vihjetekstit", "Näyttää kirjan käännetyn otsikon, kun osoitat pelimaailmassa olevaa luettavaa esinettä." },
+            characterStatTooltip = { "Hahmon ominaisuuksien vihjetekstit", "Kääntää ominaisuudet ja vastustuskyvyt käyttäen pelin ajantasaisia arvoja." },
+        },
     },
     frFR = {
         text = {
@@ -815,6 +900,7 @@ translations.enGB = translations.enUS
 Addon.settingsTranslations = translations
 
 local function ClientTranslations()
+    if Addon.preferences and Addon.preferences.locale == "fiFI" then return translations.fiFI end
     return translations[GetLocale()] or translations.enUS
 end
 

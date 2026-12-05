@@ -36,6 +36,11 @@
       "scope": "forever",
       "stage": "progress",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "3191bb744fb7efa4ba5f7b072d984a1a04ba7ba33747444bec4418f3345e581b",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -327,9 +332,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "6960a04b5e46148dbac9": "Lähikukkuloilla saalistavien preeriasusien joukossa on yksi poikkeuksellisen äkäinen naaras. Olemme alkaneet kutsua sitä Chakuyakiksi. Siitä on tullut uhka kauempaa saapuville matkalaisille.\n\nSe vaanii Kivihärän järven länsipuolella ja liikkuu metsiköstä toiseen.\n\nTee uhasta loppu ja tuo minulle Chakuyakin talja, niin kiitän sinua päällikölle. Ole varovainen, sillä Chakuyak on vaarallinen! Saatat nähdä siellä muitakin sitä etsiviä metsästäjiä. Ehkä voisitte yhdistää voimanne.",
+        "description": "Lähikukkuloilla saalistavien preeriasusien joukossa on yksi poikkeuksellisen äkäinen naaras. Olemme alkaneet kutsua sitä Chakuyakiksi. Siitä on tullut uhka kauempaa saapuville matkalaisille.\n\nSe vaanii Kivihärän järven länsipuolella ja liikkuu metsiköstä toiseen.\n\nTee uhasta loppu ja tuo minulle Chakuyakin talja, niin kiitän sinua päällikölle. Ole varovainen, sillä Chakuyak on vaarallinen! Saatat nähdä siellä muitakin sitä etsiviä metsästäjiä. Ehkä voisitte yhdistää voimanne."
+      },
       "summary": "Kukista Chakuyak ja tuo hänen taljansa.",
       "translationMetadata": {
         "fields": {
+          "dialogue.6960a04b5e46148dbac9": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

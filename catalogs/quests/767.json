@@ -14,6 +14,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "644ef6aa4eb9e2d3e3aa7dbb11811930dd612147370983a006eb2f8f39787d16",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -263,9 +268,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "d98a4ccf6f7c8a272257": "Näyn riitti on yksi Maaäidin riiteistä. Se auttaa sinua ansaitsemaan Ukkosjyrkänteen vanhimpien kunnioituksen.$b$bKansamme on oppinut, että maa on pyhin elättäjämme. Jotta voit saada näyn riitissä, sinun on puhuttava kylän hengellisen johtajan Zarlman Two-Moonsin kanssa.",
+        "description": "Näyn riitti on yksi Maaäidin riiteistä. Se auttaa sinua ansaitsemaan Ukkosjyrkänteen vanhimpien kunnioituksen.\n\nKansamme on oppinut, että maa on pyhin elättäjämme. Jotta voit saada näyn riitissä, sinun on puhuttava kylän hengellisen johtajan Zarlman Two-Moonsin kanssa."
+      },
       "summary": "Puhu Zarlman Two-Moonsille Verisorkan kylässä.",
       "translationMetadata": {
         "fields": {
+          "dialogue.d98a4ccf6f7c8a272257": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

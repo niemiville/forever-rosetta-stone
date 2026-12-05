@@ -14,6 +14,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "dc8284ea99dbd4d1e2b7be42b0ddea14735b3acdb6da48bbaaa540993554f1d6",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -265,7 +270,8 @@
     "fiFI": {
       "dialogue": {
         "3f1b1fae9a2f66a588a9": "Lähettikö päällikkö Hawkwind sinut? Maaäidin riitteihin ryhtyminen ei ole mikään pieni asia…",
-        "b4618d25db0d9f2edde3": "Autat Narachen taureneita vaatimattomissakin tehtävissä ja opit mielelläsi uutta. Ne ovat jaloja piirteitä, $n. Uskon, että vielä koittaa päivä, jolloin koko Ukkosjyrkänne ylistää sinua. Sinusta tulee suuri $c.$b$bSitä ennen sinun on lähdettävä suorittamaan kolmea Maaäidin riittiä.$b$bEnsimmäinen koitos on Voiman riitti. Mene näkijä Graytonguen luo ja kerro hänelle, että päällikkö Hawkwind lähetti sinut.$b$bNäkijä asuu kukkuloiden suojassa aivan Narachen leirin eteläpuolella."
+        "b4618d25db0d9f2edde3": "Autat Narachen taureneita vaatimattomissakin tehtävissä ja opit mielelläsi uutta. Ne ovat jaloja piirteitä, $n. Uskon, että vielä koittaa päivä, jolloin koko Ukkosjyrkänne ylistää sinua. Sinusta tulee suuri $c.$b$bSitä ennen sinun on lähdettävä suorittamaan kolmea Maaäidin riittiä.$b$bEnsimmäinen koitos on Voiman riitti. Mene näkijä Graytonguen luo ja kerro hänelle, että päällikkö Hawkwind lähetti sinut.$b$bNäkijä asuu kukkuloiden suojassa aivan Narachen leirin eteläpuolella.",
+        "description": "Autat Narachen taureneita vaatimattomissakin tehtävissä ja opit mielelläsi uutta. Ne ovat jaloja piirteitä, {name}. Uskon, että vielä koittaa päivä, jolloin koko Ukkosjyrkänne ylistää sinua. Sinusta tulee suuri {class}.\n\nSitä ennen sinun on lähdettävä suorittamaan kolmea Maaäidin riittiä.\n\nEnsimmäinen koitos on Voiman riitti. Mene näkijä Graytonguen luo ja kerro hänelle, että päällikkö Hawkwind lähetti sinut.\n\nNäkijä asuu kukkuloiden suojassa aivan Narachen leirin eteläpuolella."
       },
       "summary": "Mene näkijä Graytonguen luo kukkuloille aivan Narachen leirin eteläpuolelle.",
       "translationMetadata": {
@@ -276,6 +282,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.b4618d25db0d9f2edde3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

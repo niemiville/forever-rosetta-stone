@@ -13,6 +13,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "b08378854e384e37c520841a8974059805411c0dac922285a0bdfb5fc6a2a73f",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -262,9 +267,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "de52e5f0568d4d669988": "Meidän on aika erota, nuori ystävä. Jotta pääset soveltamaan oppimaasi, sinun on palattava sen luo, joka lähetti sinut tänne. Taureneja pidetään vielä nuorina Cenariuksen opin tiellä, mutta Turak Runetotem elää syvässä sopusoinnussa luonnon kanssa. Noudata hänen ohjeitaan, niin saat pian päätökseen tasapainon varjelemisen ensimmäiset oppitunnit.$B$BLähde nyt, nuori ystävä. Tapaamme vielä.",
+        "description": "Meidän on aika erota, nuori ystävä. Jotta pääset soveltamaan oppimaasi, sinun on palattava sen luo, joka lähetti sinut tänne. Taureneja pidetään vielä nuorina Cenariuksen opin tiellä, mutta Turak Runetotem elää syvässä sopusoinnussa luonnon kanssa. Noudata hänen ohjeitaan, niin saat pian päätökseen tasapainon varjelemisen ensimmäiset oppitunnit.\n\nLähde nyt, nuori ystävä. Tapaamme vielä."
+      },
       "summary": "Palaa Ukkosjyrkänteelle ja puhu Turak Runetotemille Vanhimpien kukkulalla.",
       "translationMetadata": {
         "fields": {
+          "dialogue.de52e5f0568d4d669988": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

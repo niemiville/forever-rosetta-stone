@@ -33,6 +33,11 @@
       "scope": "classic-era-and-forever",
       "stage": "progress",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "a72f258371cf70929c2a9dd704596a5265c81dbe5a1a430dfffdaa4625985936",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -323,7 +328,8 @@
       "dialogue": {
         "0f11688aaf29ec1413cd": "Kääpiöt valmistelevat kaivauksia luoteessa. He uskovat maan kätkevän salaisuuksia, ja niin se tekeekin. Maan kaivaminen ontoksi ja häpäiseminen ei kuitenkaan ole oikea tapa oppia siltä.$B$BKerää kääpiöiden kaivutyökalut, riko ne ja tuo rikkinäiset työkalut minulle.$B$BVoit rikkoa työkalut ahjolla. Ukkosjyrkänteellä on ahjo, mutta mikä tahansa ahjo käy, vaikka kääpiöiden leirissä.",
         "14669ca4c262afc090cb": "Kiitos, $N. Tämä rauhoittaa Mulgoren eläimiä. Jos henget suovat, se opettaa kääpiöillekin, ettei maata kaivamalla päästä viisauteen.",
-        "b7fa54cdcae70987f643": "Hei, $N. Onko sinulla rikkinäiset työkalut? Kääpiöiden kaivaukset raivostuttavat Mulgoren kodot. Tämä häpäisy on pysäytettävä!"
+        "b7fa54cdcae70987f643": "Hei, $N. Onko sinulla rikkinäiset työkalut? Kääpiöiden kaivaukset raivostuttavat Mulgoren kodot. Tämä häpäisy on pysäytettävä!",
+        "description": "Kääpiöt valmistelevat kaivauksia luoteessa. He uskovat maan kätkevän salaisuuksia, ja niin se tekeekin. Maan kaivaminen ontoksi ja häpäiseminen ei kuitenkaan ole oikea tapa oppia siltä.\n\nKerää kääpiöiden kaivutyökalut, riko ne ja tuo rikkinäiset työkalut minulle.\n\nVoit rikkoa työkalut ahjolla. Ukkosjyrkänteellä on ahjo, mutta mikä tahansa ahjo käy, vaikka kääpiöiden leirissä."
       },
       "summary": "Kerää 5 malminetsijän hakkua.\n\nRiko hakut ahjolla, niin saat rikkinäisiä työkaluja.\n\nVie 5 rikkinäistä työkalua Baine Bloodhoofille Verisorkan kylään.",
       "translationMetadata": {
@@ -339,6 +345,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.b7fa54cdcae70987f643": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

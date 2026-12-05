@@ -20,6 +20,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "619ae84d6b02495dc965d44c1092b76026b9267ee65d8bc2e5caba85179e8cb8",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -310,7 +315,8 @@
       "dialogue": {
         "0b68f9efb9f5e0b29029": "Hyvä, että tulit. Esi-isiemme henget ovat käyneet levottomiksi kautta Mulgoren ja sen rajojen tuolla puolen. En osaa sanoa, miksi. Sinun tehtäväsi on aina oppia kuuntelemaan luonnon henkiä ja toimia niiden edustajana. Pidä se mielessäsi.",
         "45a09bcff0d3cfb28a96": "Vaikka meitä yhdistää sama side luontoon, älä odota yöhaltioilta lämmintä vastaanottoa. Ylpeys sumentaa yhä heidän katseensa, mutta se ei ole meidän huolemme. Keskity Maaäidin opetuksiin. Kun viisautesi karttuu, opetan sinulle kaiken, minkä tiedän.$B$BPoikkea luonani usein, $N. Saat nähdä, millaisia kykyjä Maaäiti suo hartaimmille seuraajilleen.",
-        "5567b9a331774b70f991": "Hetki sitten eräs sanansaattaja etsi sinua, $N. Taisi olla druidikouluttaja Gart, joka hänet lähetti. Jos tämä viesti on Gartilta, lukisin sen saman tien.\n"
+        "5567b9a331774b70f991": "Hetki sitten eräs sanansaattaja etsi sinua, $N. Taisi olla druidikouluttaja Gart, joka hänet lähetti. Jos tämä viesti on Gartilta, lukisin sen saman tien.\n",
+        "description": "Hetki sitten eräs sanansaattaja etsi sinua, {name}. Taisi olla druidikouluttaja Gart, joka hänet lähetti. Jos tämä viesti on Gartilta, lukisin sen saman tien.\r\n"
       },
       "summary": "Lue Vihreä viesti ja puhu Gart Mistrunnerille Narachen leirissä.",
       "translationMetadata": {
@@ -326,6 +332,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.5567b9a331774b70f991": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

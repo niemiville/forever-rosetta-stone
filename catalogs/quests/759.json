@@ -33,6 +33,11 @@
       "scope": "classic-era-and-forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "f6d6945e38ab6fcdee35da76330e227c908118de1aa2ff8e5176d0cb593b6f04",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -323,9 +328,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "453a1cef21bf95d057c0": "Puhdistamatta on enää yksi kaivo, joka on saanut nimensä Villiharjan klaanilta. Jotta kaivon vesi puhdistuisi, maan on annettava ankaran pedon, preerian johtajasuden, hampaat. Etsi johtajasusia pohjoisesta ja palaa luokseni, kun olet saanut metsästyksen päätökseen.$B$BJohtajasudet vaeltavat usein mahtavan kaupunkimme, Ukkosjyrkänteen, juurella.",
+        "description": "Puhdistamatta on enää yksi kaivo, joka on saanut nimensä Villiharjan klaanilta. Jotta kaivon vesi puhdistuisi, maan on annettava ankaran pedon, preerian johtajasuden, hampaat. Etsi johtajasusia pohjoisesta ja palaa luokseni, kun olet saanut metsästyksen päätökseen.\n\nJohtajasudet vaeltavat usein mahtavan kaupunkimme, Ukkosjyrkänteen, juurella."
+      },
       "summary": "Vie 8 preerian johtajasuden hammasta Mull Thunderhornille Verisorkan kylään.",
       "translationMetadata": {
         "fields": {
+          "dialogue.453a1cef21bf95d057c0": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

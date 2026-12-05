@@ -8,6 +8,11 @@
       "stage": "complete",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "1e51f133d874cdf2e1dd7936a72fc68261de461d66a1dbccba811f73801fb237",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "f0d107fe1a322a82cbee": {
       "lineId": "q:775:accept",
       "npcId": 2994,
@@ -263,9 +268,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "description": "Tästä lähtien sinua arvostetaan suuressa kaupungissamme. Jokainen {race}, joka osoittaa olevansa Maaäidin riittien arvoinen suorittamalla ne, ansaitsee sen kunnian.\n\nEtsi viimeiseksi jalo johtajamme Cairne Bloodhoof, joka asuu Ukkosjyrkänteen korkeimman ylätasangon laella.",
+        "f0d107fe1a322a82cbee": "Tästä lähtien sinua arvostetaan suuressa kaupungissamme. Jokainen $r, joka osoittaa olevansa Maaäidin riittien arvoinen suorittamalla ne, ansaitsee sen kunnian.$b$bEtsi viimeiseksi jalo johtajamme Cairne Bloodhoof, joka asuu Ukkosjyrkänteen korkeimman ylätasangon laella."
+      },
       "summary": "Puhu Cairne Bloodhoofille Ukkosjyrkänteellä.",
       "translationMetadata": {
         "fields": {
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f0d107fe1a322a82cbee": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

@@ -15,6 +15,11 @@
       "stage": "progress",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "94797a01b59a31cc3579e71a7e1c94e8d55d2399abedf3e6c6942def9c4f5c11",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "ec8c06d6489cbde886e0": {
       "lineId": "q:760:accept",
       "npcId": 2948,
@@ -348,9 +353,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "description": "Henget puhuvat siitä, kuinka puhdistit Talvikavion ja Ukkossarven kaivot, nuori {name}. Villiharjan toteemi on valmis, ja viimeinen tehtäväsi odottaa.\n\nVilliharjan kaivo on Ukkosjyrkänteen pohjoispuolella. Suorita riitti! Puhdista maa hiisien myrkyistä! Virratkoon vesi jälleen puhtaana!",
+        "ec8c06d6489cbde886e0": "Henget puhuvat siitä, kuinka puhdistit Talvikavion ja Ukkossarven kaivot, nuori $N. Villiharjan toteemi on valmis, ja viimeinen tehtäväsi odottaa.$B$BVilliharjan kaivo on Ukkosjyrkänteen pohjoispuolella. Suorita riitti! Puhdista maa hiisien myrkyistä! Virratkoon vesi jälleen puhtaana!"
+      },
       "summary": "Käytä Villiharjan puhdistustoteemia Villiharjan kaivolla ja palaa sitten Mull Thunderhornin luo.",
       "translationMetadata": {
         "fields": {
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ec8c06d6489cbde886e0": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

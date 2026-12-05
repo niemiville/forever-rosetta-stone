@@ -15,6 +15,11 @@
       "stage": "progress",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "6cda909f225c422fc214749eed7e138500d5560d49b4a5d89817d297bc10fb30",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "e7821c9c7b7578d54c76": {
       "lineId": "q:758:complete",
       "npcId": 2948,
@@ -352,6 +357,7 @@
       "dialogue": {
         "3bfd5a60aff0e133dcb8": "Toteemi on valmis, $N. Jälleen on sinun tehtäväsi suorittaa puhdistusriitti.$B$BMene Ukkossarven kaivolle kylän pohjoispuolelle ja käytä riitissä Ukkossarven puhdistustoteemia. Palaa sitten luokseni.$B$BJohdattakoot henget sinua.",
         "8624f193db7f7e2a7221": "Ukkossarven kaivo on yhä saastunut, $N. Pyydän, suorita riitti!",
+        "description": "Toteemi on valmis, {name}. Jälleen on sinun tehtäväsi suorittaa puhdistusriitti.\n\nMene Ukkossarven kaivolle kylän pohjoispuolelle ja käytä riitissä Ukkossarven puhdistustoteemia. Palaa sitten luokseni.\n\nJohdattakoot henget sinua.",
         "e7821c9c7b7578d54c76": "Ukkossarven klaanin esi-isät puhuivat minulle unessa ja kiittivät teoistasi kaivollaan.$B$BKiitollisuutensa osoitukseksi he haluavat antaa sinulle tämän…"
       },
       "summary": "Käytä Ukkossarven puhdistustoteemia Ukkossarven kaivolla ja palaa sitten Mullin luo.",
@@ -363,6 +369,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.8624f193db7f7e2a7221": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

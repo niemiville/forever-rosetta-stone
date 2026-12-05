@@ -37,6 +37,11 @@
       "scope": "classic-era-and-forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "15b3c81578417705af6fdf586b9d8cce904fb75fe4e9256830ce1fb2c37c593d",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -326,9 +331,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "b4e497e17735adc20a49": "Mulgoren kodot ovat vahvoja ja sitkeitä. Me arvostamme sellaisia ominaisuuksia. Jos osaat työstää nahkaa ja haluat oppia tekemään kodonnahkalaukun, tuo minulle työssäni tarvitsemiani tarvikkeita.$B$BTee niin, niin opetan sinua.",
+        "description": "Mulgoren kodot ovat vahvoja ja sitkeitä. Me arvostamme sellaisia ominaisuuksia. Jos osaat työstää nahkaa ja haluat oppia tekemään kodonnahkalaukun, tuo minulle työssäni tarvitsemiani tarvikkeita.\n\nTee niin, niin opetan sinua."
+      },
       "summary": "Vie 4 palaa ohutta nahkaa ja 4 kerää karkeaa lankaa Veren Tallstriderille Ukkosjyrkänteelle.",
       "translationMetadata": {
         "fields": {
+          "dialogue.b4e497e17735adc20a49": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

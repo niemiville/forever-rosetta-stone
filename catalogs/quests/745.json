@@ -38,6 +38,11 @@
       "stage": "progress",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "a266f8e48a714b88762e73aa1e2f48e344258f9789151cbddc1ea7849293e087",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "fe84cdb1419e2f8e5ca0": {
       "lineId": "q:745:complete",
       "npcId": 2993,
@@ -336,6 +341,7 @@
       "dialogue": {
         "32330916001201c14501": "$N, monet levottomuudet haavoittavat tätä maata. Toivon, ettet joutuisi näkemään yhtä monta kuin minä. Yhteen niistä pyydän kuitenkin sinua perehtymään. Näet, miten pienikin uhka voi kohdella maata julmasti, jos siihen ei puututa.$B$BKalvasharjan gnollit ovat asettuneet Verisorkan kylän eteläpuolelle ja luolaan lännessä. He eivät välitä sovintoyrityksistämme ja surmaavat Mulgoren villieläimiä hillittömästi.$B$BSanat eivät enää riitä.",
         "8dd6717e62c779b33474": "Jos Kalvasharjat olisivat kunnioittaneet maata ja sen asukkaita, tätä kiistaa ei olisi koskaan syntynyt.",
+        "description": "{name}, monet levottomuudet haavoittavat tätä maata. Toivon, ettet joutuisi näkemään yhtä monta kuin minä. Yhteen niistä pyydän kuitenkin sinua perehtymään. Näet, miten pienikin uhka voi kohdella maata julmasti, jos siihen ei puututa.\n\nKalvasharjan gnollit ovat asettuneet Verisorkan kylän eteläpuolelle ja luolaan lännessä. He eivät välitä sovintoyrityksistämme ja surmaavat Mulgoren villieläimiä hillittömästi.\n\nSanat eivät enää riitä.",
         "fe84cdb1419e2f8e5ca0": "$N, hyvä että otit tehtäväni vakavasti. Maata ja sen olentoja on kunnioitettava. Elämä ja kuolema muodostavat kierron, jota ilman emme voi elää. Toinen ei voi olla olemassa ilman toista. Mieti sitä kaikessa rauhassa ja muista se aina."
       },
       "summary": "Surmaa 10 Kalvasharjan nahanparkitsijaa, 8 Kalvasharjan nylkijää ja 5 Kalvasharjan salametsästäjää. Palaa sitten Baine Bloodhoofin luo Verisorkan kylään.",
@@ -347,6 +353,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.8dd6717e62c779b33474": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

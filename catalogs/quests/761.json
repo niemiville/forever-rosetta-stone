@@ -27,6 +27,11 @@
       "stage": "progress",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "adfdd69c06797d1f5ccc2410087f81c21fa958d06955d0d547673668abadd8e6",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "e027f49e54228f80ec38": {
       "lineId": "q:761:accept",
       "npcId": 2947,
@@ -322,9 +327,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "description": "Syöksylintu on viekas lintu, jota on vaikea löytää ja metsästää. Saaliiksi saadut syöksylintujen sulat ovat osoitus metsästäjän neuvokkuudesta ja sinnikkyydestä.\n\nJos olet valmis ottamaan tehtävän vastaan, lähde tasangoille metsästämään syöksylintuja.\n\nTuo minulle niiden sulkia ja hanki kunniaa klaanillesi.\n\nSyöksylintuja voi tavata kaikkialla Mulgoressa, mutta niiden huomaamiseen tarvitaan tarkat silmät ja niiden kiinni saamiseen nopeat sorkat.",
+        "e027f49e54228f80ec38": "Syöksylintu on viekas lintu, jota on vaikea löytää ja metsästää. Saaliiksi saadut syöksylintujen sulat ovat osoitus metsästäjän neuvokkuudesta ja sinnikkyydestä.$B$BJos olet valmis ottamaan tehtävän vastaan, lähde tasangoille metsästämään syöksylintuja.$B$BTuo minulle niiden sulkia ja hanki kunniaa klaanillesi.$B$BSyöksylintuja voi tavata kaikkialla Mulgoressa, mutta niiden huomaamiseen tarvitaan tarkat silmät ja niiden kiinni saamiseen nopeat sorkat."
+      },
       "summary": "Vie 8 syöksylinnun komeaa sulkaa Harken Windtotemille Verisorkan kylään.",
       "translationMetadata": {
         "fields": {
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.e027f49e54228f80ec38": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

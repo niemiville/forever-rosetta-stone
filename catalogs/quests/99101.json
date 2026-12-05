@@ -17,6 +17,11 @@
       "stage": "complete",
       "variant": 0
     },
+    "description": {
+      "sourceDescriptionSha256": "6181e445afa00e4b404bff3a9c5973664b37a238bd7500bb2882805a718ac31c",
+      "sourceField": "description",
+      "stage": "accept"
+    },
     "f142a663adaa35113b6f": {
       "contributionId": 1954,
       "lineId": "q:99101:accept",
@@ -303,9 +308,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "description": "Baine Bloodhoof johtaa kyläämme. Hänen on saatava heti tieto tästä tunkeutumisesta.\n\nVie hänelle kaukokulkija Malahin raportti. Löydät hänet kylän keskeltä.\n\nPidä kiirettä. Aikaa ei ole hukattavaksi!",
+        "f142a663adaa35113b6f": "Baine Bloodhoof johtaa kyläämme. Hänen on saatava heti tieto tästä tunkeutumisesta.\n\nVie hänelle kaukokulkija Malahin raportti. Löydät hänet kylän keskeltä.\n\nPidä kiirettä. Aikaa ei ole hukattavaksi!"
+      },
       "summary": "Vie pitkänkulkija Malahin raportti Baine Bloodhoofille.",
       "translationMetadata": {
         "fields": {
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f142a663adaa35113b6f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

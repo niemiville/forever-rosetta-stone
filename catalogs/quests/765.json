@@ -33,6 +33,11 @@
       "scope": "classic-era-and-forever",
       "stage": "progress",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "e39d2bc840d50d96552098353896f321c1f8187971414147cf950b99dae5d5c2",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -322,9 +327,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "193c1ff6f999edb35693": "Karavaanista pelastamiesi asiakirjojen mukaan Venture-yhtiö on laatinut monenlaisia suunnitelmia ajaakseen meidät mailtamme. Sitten he saisivat ryövätä niitä mielin määrin.$b$bMinua kauhistuttaa ja kuvottaa, kuinka alas he ovat valmiita vajoamaan tavoitteidensa vuoksi. Haluan suunnitelmien päätekijän hengiltä. Hänen nimensä on työnjohtaja Fizsprocket. Löydät hänet Venture-yhtiön kaivokselta ryöstetyn karavaanin itäpuolelta. Tuo minulle hänen kirjoitusalustansa, niin katsotaan, selviääkö siitä mitään hyödyllistä.",
+        "description": "Karavaanista pelastamiesi asiakirjojen mukaan Venture-yhtiö on laatinut monenlaisia suunnitelmia ajaakseen meidät mailtamme. Sitten he saisivat ryövätä niitä mielin määrin.\n\nMinua kauhistuttaa ja kuvottaa, kuinka alas he ovat valmiita vajoamaan tavoitteidensa vuoksi. Haluan suunnitelmien päätekijän hengiltä. Hänen nimensä on työnjohtaja Fizsprocket. Löydät hänet Venture-yhtiön kaivokselta ryöstetyn karavaanin itäpuolelta. Tuo minulle hänen kirjoitusalustansa, niin katsotaan, selviääkö siitä mitään hyödyllistä."
+      },
       "summary": "Surmaa työnjohtaja Fizsprocket ja vie hänen kirjoitusalustansa Morin Cloudstalkerille Verisorkan kylään.",
       "translationMetadata": {
         "fields": {
+          "dialogue.193c1ff6f999edb35693": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",

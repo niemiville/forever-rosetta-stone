@@ -7,6 +7,11 @@
       "scope": "classic-era-and-forever",
       "stage": "accept",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "9c9412fd629fdd3d76028da7a1ce90c7df7635ac8ef3062627d4afb67defebdc",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -216,12 +221,18 @@
     },
     "fiFI": {
       "dialogue": {
-        "629edcaa738776c6c9e4": "Muutama päivä sitten löysimme Venture-yhtiön vartioidun karavaanin Kivihäränjärven pohjoisrannalta. Olimme menettäneet kaksi toveriamme aiemmassa taistelussa, joten kävimme viipymättä karavaanin kimppuun ja tuhosimme sen.$b$bJätimme tarvikelaatikot sinne, sillä luulimme tulen tuhoavan kaiken arvokkaan. Palaneiden vaunujen lähellä on kuitenkin nähty Venture-yhtiön romunkerääjiä, joten ehkä erehdyimme.$b$bVoisitko mennä karavaanille ja tutkia laatikot?"
+        "629edcaa738776c6c9e4": "Muutama päivä sitten löysimme Venture-yhtiön vartioidun karavaanin Kivihäränjärven pohjoisrannalta. Olimme menettäneet kaksi toveriamme aiemmassa taistelussa, joten kävimme viipymättä karavaanin kimppuun ja tuhosimme sen.$b$bJätimme tarvikelaatikot sinne, sillä luulimme tulen tuhoavan kaiken arvokkaan. Palaneiden vaunujen lähellä on kuitenkin nähty Venture-yhtiön romunkerääjiä, joten ehkä erehdyimme.$b$bVoisitko mennä karavaanille ja tutkia laatikot?",
+        "description": "Muutama päivä sitten löysimme Venture-yhtiön vartioidun karavaanin Kivihäränjärven pohjoisrannalta. Olimme menettäneet kaksi toveriamme aiemmassa taistelussa, joten kävimme viipymättä karavaanin kimppuun ja tuhosimme sen.\n\nJätimme tarvikelaatikot sinne, sillä luulimme tulen tuhoavan kaiken arvokkaan. Palaneiden vaunujen lähellä on kuitenkin nähty Venture-yhtiön romunkerääjiä, joten ehkä erehdyimme.\n\nVoisitko mennä karavaanille ja tutkia laatikot?"
       },
       "summary": "Morin Cloudstalker pyytää sinua tutkimaan tarvikelaatikon sisällön ryöstetyn karavaanin luona.",
       "translationMetadata": {
         "fields": {
           "dialogue.629edcaa738776c6c9e4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

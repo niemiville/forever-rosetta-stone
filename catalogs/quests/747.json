@@ -37,6 +37,11 @@
       "scope": "classic-era-and-forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "a7be82ce7f12dcc214847e2b851fd6f4d3ad02c69d2783eef420234b91a07381",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -328,9 +333,11 @@
       "dialogue": {
         "2b3df2008d6ce3d49881": "Kun tuot heimolle lihaa ja sulkia, otat ensimmäisen askeleen kohti sitä, että päällikkö tunnustaa sinut metsästäjäksi.",
         "9b9e8e23731b6990bd93": "Sinussa on ainesta. Vielä näytät heimolle, mihin pystyt. Ehkä jo pian sinut toivotetaan tervetulleeksi Ukkosjyrkänteen suureen kaupunkiin. Sitä ennen sinun on kuitenkin näytettävä taitosi isälleni, päällikkö Hawkwindille.$b$bTäällä Punapilven ylätasangolla olemme ylpeitä metsästystaidoistamme. Me taurenit metsästämme sekä tarpeeseen että huviksemme. Lihavarastomme ovat käyneet vähiin, ja tarvitsemme sulkia vaatteisiin. Metsästä lähistön tasankojuoksijoita ja näytä taitosi täydentämällä kylän varastoja.",
-        "9e7e8aea4ed5e3f6329e": "Narachen taurenit kiittävät sinua, $n. Sinussa on paljon ainesta."
+        "9e7e8aea4ed5e3f6329e": "Narachen taurenit kiittävät sinua, $n. Sinussa on paljon ainesta.",
+        "description": "Sinussa on ainesta. Vielä näytät heimolle, mihin pystyt. Ehkä jo pian sinut toivotetaan tervetulleeksi Ukkosjyrkänteen suureen kaupunkiin. Sitä ennen sinun on kuitenkin näytettävä taitosi isälleni, päällikkö Hawkwindille.\n\nTäällä Punapilven ylätasangolla olemme ylpeitä metsästystaidoistamme. Me taurenit metsästämme sekä tarpeeseen että huviksemme. Lihavarastomme ovat käyneet vähiin, ja tarvitsemme sulkia vaatteisiin. Metsästä lähistön tasankojuoksijoita ja näytä taitosi täydentämällä kylän varastoja."
       },
       "summary": "Grull Hawkwind pyytää tuomaan Narachen leiriin 7 tasankojuoksijan sulkaa ja 7 palaa tasankojuoksijan lihaa.",
+      "title": "Metsästys alkaa",
       "translationMetadata": {
         "fields": {
           "dialogue.2b3df2008d6ce3d49881": {
@@ -348,7 +355,18 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"
           },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "canonicalEnglishSha256": "ddf32412ea35f950639079a3d3ae838d8878d096b836eae2f623dd99b6a24c13",
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

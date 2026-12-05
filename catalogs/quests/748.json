@@ -37,6 +37,11 @@
       "scope": "classic-era-and-forever",
       "stage": "progress",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "7113b44c6cfcf37c729777a6d4ef357ad1c7d7f1069d4b67e9fc948a1764cefb",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -329,7 +334,8 @@
       "dialogue": {
         "2791e5428ab0946cd9db": "Hyvin tehty, $N. Otan nämä vastaan ja sidon niiden voiman puhdistustoteemiin.",
         "3a6a5d9a277eb8fee6ed": "Hiidet ja niiden kätyrit ovat saastuttaneet pyhät kaivomme! Tämä ei voi jatkua.$B$BMinun on tehtävä jokaista kaivoa varten puhdistustoteemi. Sinä viet toteemin kaivolle ja suoritat puhdistusriitin.$B$BEnsiksi valmistamme puhdistustoteemin Talvikavion kaivolle. Tarvitsemme siihen maan apua. Metsästä preeriasusilta tassuja ja täysikasvuisilta tasankojuoksijoilta kynsiä. Löydät niitä lounaasta.$B$BTuo tassut ja kynnet minulle, $N.",
-        "9aa7148a8bd7bb0c24a3": "Saitko tassut ja kynnet, $N?"
+        "9aa7148a8bd7bb0c24a3": "Saitko tassut ja kynnet, $N?",
+        "description": "Hiidet ja niiden kätyrit ovat saastuttaneet pyhät kaivomme! Tämä ei voi jatkua.\n\nMinun on tehtävä jokaista kaivoa varten puhdistustoteemi. Sinä viet toteemin kaivolle ja suoritat puhdistusriitin.\n\nEnsiksi valmistamme puhdistustoteemin Talvikavion kaivolle. Tarvitsemme siihen maan apua. Metsästä preeriasusilta tassuja ja täysikasvuisilta tasankojuoksijoilta kynsiä. Löydät niitä lounaasta.\n\nTuo tassut ja kynnet minulle, {name}."
       },
       "summary": "Vie 6 preeriasuden tassua ja 4 tasankojuoksijan kynttä Mull Thunderhornille Verisorkan kylään.",
       "translationMetadata": {
@@ -345,6 +351,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.9aa7148a8bd7bb0c24a3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS"

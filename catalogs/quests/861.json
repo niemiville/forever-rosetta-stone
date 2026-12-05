@@ -33,6 +33,11 @@
       "scope": "classic-era-and-forever",
       "stage": "complete",
       "variant": 0
+    },
+    "description": {
+      "sourceDescriptionSha256": "85fa812529015d34a457ef19b930937e745fe980c38cbc42c07d208cc9a7a715",
+      "sourceField": "description",
+      "stage": "accept"
     }
   },
   "locales": {
@@ -323,9 +328,23 @@
       }
     },
     "fiFI": {
+      "dialogue": {
+        "6c0a589805ef5a36cd37": "Näen, että mielesi tekee lähteä tutkimaan maailmaa. Minullakin oli kerran polte vaeltaa...$B$BVaeltaa ja metsästää. Metsästys on näet taurenin suurin kunnia.$B$BJos todella tahdot kulkea metsästäjän tietä, Melor Stonehoof voi opastaa sinua. Hänet löydät Ukkosjyrkänteeltä, Metsästäjien nousemalta.$B$BOsoita hänelle taitosi ja päättäväisyytesi tuomalla hänelle Mulgoren tasankovaanijoiden kynsiä. Ne ovat sitkeitä ja viekkaita, sopivaa saalista sinulle metsästäjän tiellä, nuori $c.",
+        "description": "Näen, että mielesi tekee lähteä tutkimaan maailmaa. Minullakin oli kerran polte vaeltaa...\n\nVaeltaa ja metsästää. Metsästys on näet taurenin suurin kunnia.\n\nJos todella tahdot kulkea metsästäjän tietä, Melor Stonehoof voi opastaa sinua. Hänet löydät Ukkosjyrkänteeltä, Metsästäjien nousemalta.\n\nOsoita hänelle taitosi ja päättäväisyytesi tuomalla hänelle Mulgoren tasankovaanijoiden kynsiä. Ne ovat sitkeitä ja viekkaita, sopivaa saalista sinulle metsästäjän tiellä, nuori {class}."
+      },
       "summary": "Vie 4 tasangon hiipijän kynttä Melor Stonehoofille Ukkosjyrkänteelle.",
       "translationMetadata": {
         "fields": {
+          "dialogue.6c0a589805ef5a36cd37": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
           "summary": {
             "origin": "ai",
             "source": "ForeverRosettaStoneAI",
