@@ -1,5 +1,9 @@
 # Forever Rosetta Stone
 
+On the Finnish localization branch, use [the Finnish translation guidelines](TRANSLATION_GUIDELINES.md)
+for wording and terminology and [the Finnish implementation plan](docs/finnish-localization.md)
+for the pilot scope. The repository's existing source, catalog and validation rules still apply.
+
 The authoritative import/update/resync policy and workflow is
 [`docs/import-resync.md`](docs/import-resync.md). Read it before source-driven changes.
 Use the newest verified applicable game build for each field. One verified source
